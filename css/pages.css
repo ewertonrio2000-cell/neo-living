@@ -3598,6 +3598,57 @@ html[data-theme="light"] .hero.hero--editorial {
     .hc__ver b { display: none; }
 }
 
+/* Highlights: cards colados, em P&B e translúcidos sobre as ondas do
+   fundo; só o card sob o cursor (ou, no toque, o do centro da tela)
+   acende em cor. O P&B vem de uma camada em mix-blend saturation dentro
+   de .hc__midia (filter fixo nas 16 fotos já deixou fotos pretas); a
+   camada precisa da foto opaca por baixo, por isso a translucidez fica
+   no grupo inteiro e não na foto. */
+.destaques .hl { gap: 0; }
+
+.destaques .hc { background: transparent; }
+
+.destaques .hc__midia {
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+    opacity: .34;
+    transition: opacity 700ms var(--ease-out);
+}
+
+.destaques .hc__bw {
+    position: absolute;
+    inset: 0;
+    background: #808080;
+    mix-blend-mode: saturation;
+    transition: opacity 700ms var(--ease-out);
+}
+
+.destaques .hc__topo,
+.destaques .hc__tit,
+.destaques .hc__rod {
+    opacity: .62;
+    transition: opacity 600ms var(--ease-out);
+}
+
+.destaques .hc:hover .hc__midia,
+.destaques .hc:focus-visible .hc__midia,
+.destaques .hc.is-lit .hc__midia { opacity: 1; }
+
+.destaques .hc:hover .hc__bw,
+.destaques .hc:focus-visible .hc__bw,
+.destaques .hc.is-lit .hc__bw { opacity: 0; }
+
+.destaques .hc:hover :is(.hc__topo, .hc__tit, .hc__rod),
+.destaques .hc:focus-visible :is(.hc__topo, .hc__tit, .hc__rod),
+.destaques .hc.is-lit :is(.hc__topo, .hc__tit, .hc__rod) { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+    .destaques .hc__midia,
+    .destaques .hc__bw,
+    .destaques :is(.hc__topo, .hc__tit, .hc__rod) { transition: none; }
+}
+
 /* Our Practice: mesma lista de cards horizontais, com o respiro lateral da seção */
 .hl--practice { padding: 0 var(--space-md); }
 

@@ -1204,6 +1204,28 @@
         initFingerprintFX();
         initCategoryFolders();
         initProjectModal();
+        initHighlightsLuz();
+    }
+
+    // Highlights no toque: sem cursor, acende o card mais perto do centro da tela
+    function initHighlightsLuz() {
+        const cards = Array.from(document.querySelectorAll('.destaques .hc'));
+        if (!cards.length || !window.matchMedia || !window.matchMedia('(hover: none)').matches) return;
+        let raf = 0;
+        function pick() {
+            raf = 0;
+            const mid = window.innerHeight / 2;
+            let best = null, bestD = Infinity;
+            cards.forEach((c) => {
+                const r = c.getBoundingClientRect();
+                if (r.bottom < 0 || r.top > window.innerHeight) return;
+                const d = Math.abs((r.top + r.bottom) / 2 - mid);
+                if (d < bestD) { bestD = d; best = c; }
+            });
+            cards.forEach((c) => c.classList.toggle('is-lit', c === best));
+        }
+        window.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(pick); }, { passive: true });
+        pick();
     }
 
     if (document.readyState === 'loading') {
