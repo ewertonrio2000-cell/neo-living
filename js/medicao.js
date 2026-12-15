@@ -146,15 +146,15 @@
 
     // ---------- aviso de cookies ----------
     const CSS = `
-    .nl-cookies{position:fixed;z-index:9999;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:min(420px,calc(100vw - 32px));background:#fff;color:#0A0A0A;border:1px solid #DCDCDC;box-shadow:0 12px 40px rgba(0,0,0,.12);padding:20px 22px;font-family:'Jost','Oswald',-apple-system,sans-serif;font-size:14px;line-height:1.5}
+    .nl-cookies{position:fixed;z-index:9999;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:min(420px,calc(100vw - 32px));background:#0A0A0A;color:#F2F4F3;border:1px solid rgba(163,178,172,.35);box-shadow:0 12px 40px rgba(0,0,0,.5);padding:20px 22px;font-family:'Jost','Oswald',-apple-system,sans-serif;font-size:14px;line-height:1.5}
     .nl-cookies[hidden]{display:none}
-    .nl-cookies__t{font-family:'Oswald','Josefin Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#7D5F28;margin:0 0 8px}
-    .nl-cookies p{margin:0 0 14px;color:#4A4A4A}
-    .nl-cookies a{color:#0A0A0A;text-decoration:underline;text-underline-offset:3px}
+    .nl-cookies__t{font-family:'Oswald','Josefin Sans',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:#D9BC85;margin:0 0 8px}
+    .nl-cookies p{margin:0 0 14px;color:#A3B2AC}
+    .nl-cookies a{color:#F2F4F3;text-decoration:underline;text-underline-offset:3px}
     .nl-cookies__b{display:flex;gap:8px;flex-wrap:wrap}
-    .nl-cookies button{font:inherit;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;cursor:pointer;border:1px solid #0A0A0A;background:#0A0A0A;color:#fff}
-    .nl-cookies button.nl-cookies__nao{background:transparent;color:#0A0A0A}
-    .nl-cookies button:focus-visible{outline:2px solid #A8813A;outline-offset:2px}
+    .nl-cookies button{font:inherit;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:10px 18px;cursor:pointer;border:1px solid #F2C12E;background:#F2C12E;color:#0A0A0A}
+    .nl-cookies button.nl-cookies__nao{background:transparent;color:#F2F4F3;border-color:rgba(163,178,172,.5)}
+    .nl-cookies button:focus-visible{outline:2px solid #F2C12E;outline-offset:2px}
     .nl-cookies-prefs{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}`;
 
     let estiloPosto = false;
