@@ -3612,7 +3612,7 @@ html[data-theme="light"] .hero.hero--editorial {
     position: absolute;
     inset: 0;
     isolation: isolate;
-    opacity: .34;
+    opacity: .24;
     transition: opacity 700ms var(--ease-out);
 }
 
