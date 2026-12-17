@@ -4440,3 +4440,28 @@ html[data-theme="light"] .hero.hero--editorial {
     .process-section__inner { --pad-card: 5cqw; }
     .process-grid .step-card { min-height: 0; }
 }
+
+/* =========================================================
+   EXECUÇÃO FULL — vídeo no card da coluna fixa (17/12/2026)
+   Vídeo recortado em 4:5 (o formato do card), sem som, em loop;
+   um degradê escuro embaixo mantém o rótulo legível.
+   ========================================================= */
+.placeholder-img--video { background: #0A0A0A; }
+.placeholder-img--video::before { display: none; }
+.placeholder-img--video::after {
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(10, 10, 10, 0) 62%, rgba(10, 10, 10, 0.72) 100%);
+}
+.placeholder-img__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.placeholder-img--video .placeholder-img__label {
+    position: relative;
+    z-index: 2;
+    color: #FFFFFF;
+}
