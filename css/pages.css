@@ -4239,3 +4239,113 @@ html[data-theme="light"] .hero.hero--editorial {
 @media (max-width: 600px) {
     .t-secao { font-size: clamp(1.5rem, 8.2vw, 2.25rem); }
 }
+
+/* =========================================================
+   TÍTULOS DE SEÇÃO — linha de ouro com brilho (17/12/2026, v2)
+   Linha reta e precisa que corre por baixo do título, faz uma curva
+   arredondada no fim e sobe pela direita, parando com ponta redonda.
+   Montada por camadas de máscara (sem esticar a curva em nenhum tamanho):
+   reta de baixo + ponta esquerda + curva (SVG 18×18) + subida + ponta de cima.
+   Cor: degradê da paleta Gold Study, com um brilho claro que passa ao longo
+   da linha (some com "reduzir movimento").
+   ========================================================= */
+.t-frame,
+.t-frame.t-secao { padding: 0 0 0.2em 0; }
+
+.t-frame::after {
+    --traco: 3px;
+    --curva: 18px;
+    --subida: 0.62em;
+    content: "";
+    position: absolute;
+    top: auto;
+    left: 0;
+    right: -0.55em;
+    bottom: -0.1em;
+    height: 1em;
+    pointer-events: none;
+    background:
+        linear-gradient(100deg, transparent 42%, rgba(250, 240, 208, 0.85) 47.5%, #FFFFFF 50%, rgba(250, 240, 208, 0.85) 52.5%, transparent 58%) 100% 0 / 300% 100% no-repeat,
+        linear-gradient(90deg, #C89020 0%, #E0B840 45%, #F0D890 80%, #FAF0D0 100%);
+    -webkit-mask:
+        linear-gradient(#000 0 0) left 1.5px bottom 0 / calc(100% - var(--curva) - 1.5px) var(--traco) no-repeat,
+        radial-gradient(circle closest-side, #000 96%, transparent) left 0 bottom 0 / var(--traco) var(--traco) no-repeat,
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M0 16.5A16.5 16.5 0 0 0 16.5 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") right 0 bottom 0 / var(--curva) var(--curva) no-repeat,
+        linear-gradient(#000 0 0) right 0 bottom calc(var(--curva) - 0.5px) / var(--traco) calc(var(--subida) - var(--curva) - 1px) no-repeat,
+        radial-gradient(circle closest-side, #000 96%, transparent) right 0 bottom calc(var(--subida) - var(--traco)) / var(--traco) var(--traco) no-repeat;
+            mask:
+        linear-gradient(#000 0 0) left 1.5px bottom 0 / calc(100% - var(--curva) - 1.5px) var(--traco) no-repeat,
+        radial-gradient(circle closest-side, #000 96%, transparent) left 0 bottom 0 / var(--traco) var(--traco) no-repeat,
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M0 16.5A16.5 16.5 0 0 0 16.5 0' fill='none' stroke='%23000' stroke-width='3'/%3E%3C/svg%3E") right 0 bottom 0 / var(--curva) var(--curva) no-repeat,
+        linear-gradient(#000 0 0) right 0 bottom calc(var(--curva) - 0.5px) / var(--traco) calc(var(--subida) - var(--curva) - 1px) no-repeat,
+        radial-gradient(circle closest-side, #000 96%, transparent) right 0 bottom calc(var(--subida) - var(--traco)) / var(--traco) var(--traco) no-repeat;
+    animation: nl-linha-brilho 5.5s cubic-bezier(0.45, 0, 0.2, 1) infinite;
+}
+
+@keyframes nl-linha-brilho {
+    0%        { background-position: 100% 0, 0 0; }
+    62%, 100% { background-position: 0% 0, 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .t-frame::after { animation: none; background-position: 50% 0, 0 0; }
+}
+
+/* =========================================================
+   TÍTULOS ALINHADOS COM OS TÍTULOS DOS CARDS (17/12/2026)
+   O cabeçalho ocupa a mesma largura da lista de cards e recua o mesmo
+   tanto que o título dentro do card (--m do .hc, em % da largura).
+   ========================================================= */
+.destaques__head {
+    max-width: 1880px;
+    margin: 0 auto;
+    padding: 0 0 var(--space-md);
+    container-type: inline-size;
+}
+.services-section > .container {
+    max-width: 1880px;
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+}
+.services-section__head { container-type: inline-size; }
+.destaques__head > *,
+.services-section__head > * { margin-left: 3.4cqw; }
+@media (max-width: 1100px) {
+    .destaques__head > *,
+    .services-section__head > * { margin-left: 3.6cqw; }
+}
+@media (max-width: 768px) {
+    .destaques__head { padding: 0 0 var(--space-md); }
+    .destaques__head > *,
+    .services-section__head > * { margin-left: 5cqw; }
+}
+/* Three-Step: o título começa onde começa o texto dentro dos cards */
+.process-section__inner { --pad-card: clamp(24px, 2.6vw, 40px); }
+.process-section__head > * { margin-left: var(--pad-card); }
+
+/* =========================================================
+   CARDS DE VIDRO NEUTRO (17/12/2026)
+   Todos os cards de foto ganham acabamento de vidro: canto arredondado,
+   borda de luz fina, reflexo diagonal claro e sombra macia — sem tom
+   dourado, para não competir com a foto.
+   ========================================================= */
+.hl { gap: clamp(12px, 1.4vw, 22px); }
+.destaques .hl { gap: clamp(12px, 1.4vw, 22px); }
+.hc {
+    border-radius: clamp(14px, 1.5vw, 24px);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.hc::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    border-radius: inherit;
+    pointer-events: none;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.34),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.06),
+        inset 0 0 44px rgba(255, 255, 255, 0.05);
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 20%, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 72%, rgba(255, 255, 255, 0.05) 100%);
+}

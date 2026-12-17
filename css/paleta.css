@@ -245,4 +245,253 @@ a.contact-direct__value:hover,
 /* ficha de projeto: os dourados fixos viram amarelo */
 .pmodal__nav:hover { color: var(--neo-amarelo); }
 
+/* =========================================================
+   FOLHA DE OURO + CARD DE VIDRO DOURADO (17/12/2026, v2 — referência "Golden Metallic Texture")
+   Textura: foto de folha de ouro amassada gerada para o site (4K) e pintada com a
+   paleta Gold Study; arquivo em assets/images/texturas (1920 no geral, 4K em telas grandes).
+   Faixas de ouro: a folha no fundo, com um véu dourado claro para o texto preto continuar legível.
+   Cards no ouro e no Three-Step: vidro sobre a folha, centro mais escuro (como na referência),
+   título branco, número numa pílula de vidro, barra de chevrons e filetes no rodapé.
+   ========================================================= */
+:root {
+    --folha-ouro: url("../assets/images/texturas/folha-ouro-1920.webp");
+    --folha-vidro: url("../assets/images/texturas/folha-ouro-vidro.webp");   /* a folha vista através do vidro fosco */
+}
+@media (min-width: 1921px) {
+    :root { --folha-ouro: url("../assets/images/texturas/folha-ouro-4k.webp"); }
+}
+
+.cta-section,
+.site-footer,
+.pillars-section,
+.diferenciais-section,
+.concept-blocks,
+.hl > .cat-drawer {
+    background:
+        linear-gradient(115deg, rgba(250, 240, 208, 0.32) 0%, rgba(240, 216, 144, 0.18) 40%, rgba(224, 184, 64, 0.10) 100%),
+        var(--folha-ouro) center / cover no-repeat,
+        #C89020;
+}
+.site-footer {
+    background:
+        linear-gradient(115deg, rgba(250, 240, 208, 0.55) 0%, rgba(240, 216, 144, 0.48) 100%),
+        var(--folha-ouro) center / cover no-repeat,
+        #C89020;
+}
+
+/* ---------- o card de vidro dourado ---------- */
+.step-card,
+.pillars-section .pillar-card,
+.diferenciais-section .diferencial-card,
+.concept-card__hologram {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: clamp(20px, 1.8vw, 28px);
+    border: 1px solid rgba(250, 240, 208, 0.62);
+    background:
+        linear-gradient(158deg, rgba(255, 250, 235, 0.30) 0%, rgba(255, 250, 235, 0.08) 26%, rgba(255, 250, 235, 0) 48%, rgba(255, 250, 235, 0) 82%, rgba(255, 250, 235, 0.10) 100%),
+        radial-gradient(ellipse 80% 72% at 46% 50%, rgba(38, 22, 2, 0.66), rgba(38, 22, 2, 0.48) 60%, rgba(38, 22, 2, 0.26) 100%),
+        var(--folha-vidro) var(--folha-pos, 30% 40%) / 220% auto no-repeat,
+        #8C6010;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.60),
+        inset 1px 0 0 rgba(255, 255, 255, 0.18),
+        inset 0 -14px 34px rgba(58, 39, 5, 0.38),
+        0 28px 64px rgba(20, 12, 0, 0.45),
+        0 3px 10px rgba(20, 12, 0, 0.30);
+    -webkit-backdrop-filter: none;
+            backdrop-filter: none;
+    color: #FFFFFF;
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255, 255, 255, 0.90);
+    --accent-amber: #FAF0D0;
+}
+.step-card:nth-child(2),
+.pillars-section .pillar-card:nth-child(2),
+.diferenciais-section .diferencial-card:nth-child(2) { --folha-pos: 62% 20%; }
+.step-card:nth-child(3),
+.pillars-section .pillar-card:nth-child(3),
+.diferenciais-section .diferencial-card:nth-child(3) { --folha-pos: 85% 70%; }
+.diferenciais-section .diferencial-card:nth-child(4) { --folha-pos: 12% 85%; }
+
+.step-card,
+.pillars-section .pillar-card,
+.diferenciais-section .diferencial-card {
+    padding: var(--pad-card, clamp(24px, 2.6vw, 40px));
+    padding-bottom: calc(var(--pad-card, clamp(24px, 2.6vw, 40px)) + 34px);
+}
+.step-card:hover,
+.pillars-section .pillar-card:hover,
+.diferenciais-section .diferencial-card:hover {
+    transform: translateY(-6px);
+    background-color: #8C6010;
+}
+.step-card { transition: transform 520ms var(--ease-out), box-shadow 520ms var(--ease-out); }
+
+/* filetes finos no rodapé do card (os "riscos" de baixo da referência) */
+.step-card::before,
+.pillars-section .pillar-card::before,
+.diferenciais-section .diferencial-card::before {
+    content: "";
+    position: absolute;
+    top: auto;
+    left: 34%;
+    right: 0;
+    bottom: 22px;
+    width: auto;
+    height: 13px;
+    z-index: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(180deg, rgba(250, 240, 208, 0.55) 0 1px, transparent 1px 4px);
+    -webkit-mask: linear-gradient(90deg, transparent, #000 30%);
+            mask: linear-gradient(90deg, transparent, #000 30%);
+}
+.step-card::after,
+.step-card:hover::after { content: none; }
+
+/* texto branco */
+.step-card > *,
+.pillars-section .pillar-card > *,
+.diferenciais-section .diferencial-card > * { position: relative; z-index: 1; }
+.step-card__title,
+.step-card:hover .step-card__title,
+.pillars-section .pillar-card__title,
+.diferenciais-section .diferencial-card__title {
+    color: #FFFFFF;
+    text-shadow: 0 1px 2px rgba(30, 18, 0, 0.45), 0 2px 18px rgba(30, 18, 0, 0.35);
+}
+.step-card__desc,
+.pillars-section .pillar-card__text,
+.diferenciais-section .diferencial-card__text {
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 10px rgba(30, 18, 0, 0.55);
+}
+.diferenciais-section .diferencial-card__icon { color: #FAF0D0; }
+
+/* número numa pílula de vidro (o "FEATURED" da referência) */
+.step-card__num,
+.step-card:hover .step-card__num,
+.pillars-section .pillar-card__num {
+    display: inline-block;
+    width: auto;
+    margin-bottom: clamp(16px, 1.6vw, 24px);
+    padding: 0.55em 1.15em 0.5em;
+    border-radius: 12px;
+    border: 1px solid rgba(250, 240, 208, 0.62);
+    background: rgba(255, 250, 235, 0.14);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    font-family: var(--font-body);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    line-height: 1;
+    color: #FFFFFF;
+    transform: none;
+}
+
+/* barra de chevrons de vidro, entre o título e o texto */
+.step-card__title::after,
+.pillars-section .pillar-card__title::after,
+.diferenciais-section .diferencial-card__title::after {
+    content: "";
+    display: block;
+    width: min(230px, 78%);
+    height: 32px;
+    margin: clamp(14px, 1.4vw, 20px) 0 clamp(14px, 1.4vw, 18px);
+    border-radius: 9px;
+    border: 1px solid rgba(250, 240, 208, 0.55);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.40);
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='14' viewBox='0 0 13 14'%3E%3Cpath d='M3 2l5 5-5 5' fill='none' stroke='%23FAF0D0' stroke-opacity='0.75' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 10px 50% / 13px 14px repeat-x,
+        rgba(255, 250, 235, 0.10);
+    background-repeat: space no-repeat, no-repeat;
+    -webkit-background-clip: border-box;
+            background-clip: border-box;
+}
+
+/* Head Designers: o painel que abre sob Cool Hunters / Avant-garde / Visionárias */
+.concept-card__hologram {
+    position: absolute;
+    border-top: 1px solid rgba(250, 240, 208, 0.62);
+    padding: clamp(20px, 2vw, 30px);
+    margin-top: 10px;
+}
+.concept-card__hologram::before,
+.concept-card__hologram::after,
+.concept-card__hologram-corner,
+.concept-card__hologram-scan { display: none; }
+.concept-card__hologram-text {
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+    color: rgba(255, 255, 255, 0.95);
+    text-shadow: 0 1px 10px rgba(30, 18, 0, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .step-card:hover,
+    .pillars-section .pillar-card:hover,
+    .diferenciais-section .diferencial-card:hover { transform: none; }
+}
+
+/* CTA "Pronto para um projeto": o conteúdo vira o mesmo card de vidro dourado */
+.cta-section .cta-section__inner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: calc(100% - 2 * var(--space-md));
+    max-width: 1080px;
+    padding: clamp(36px, 4.4vw, 72px) clamp(24px, 4vw, 64px) clamp(56px, 5.4vw, 88px);
+    border-radius: clamp(20px, 1.8vw, 28px);
+    border: 1px solid rgba(250, 240, 208, 0.62);
+    background:
+        linear-gradient(158deg, rgba(255, 250, 235, 0.30) 0%, rgba(255, 250, 235, 0.08) 26%, rgba(255, 250, 235, 0) 48%, rgba(255, 250, 235, 0) 82%, rgba(255, 250, 235, 0.10) 100%),
+        radial-gradient(ellipse 80% 72% at 50% 46%, rgba(38, 22, 2, 0.66), rgba(38, 22, 2, 0.48) 60%, rgba(38, 22, 2, 0.26) 100%),
+        var(--folha-vidro) 50% 40% / cover no-repeat,
+        #8C6010;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.60),
+        inset 1px 0 0 rgba(255, 255, 255, 0.18),
+        inset 0 -14px 34px rgba(58, 39, 5, 0.38),
+        0 28px 64px rgba(20, 12, 0, 0.45),
+        0 3px 10px rgba(20, 12, 0, 0.30);
+}
+.cta-section .cta-section__inner::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    right: 0;
+    bottom: 24px;
+    height: 13px;
+    z-index: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(180deg, rgba(250, 240, 208, 0.55) 0 1px, transparent 1px 4px);
+    -webkit-mask: linear-gradient(90deg, transparent, #000 30%);
+            mask: linear-gradient(90deg, transparent, #000 30%);
+}
+.cta-section .cta-section__inner > * { position: relative; z-index: 1; }
+.cta-section .cta-section__heading {
+    color: #FFFFFF;
+    text-shadow: 0 1px 2px rgba(30, 18, 0, 0.45), 0 2px 18px rgba(30, 18, 0, 0.35);
+}
+.cta-section .cta-section__heading::after {
+    content: "";
+    display: block;
+    width: min(260px, 70%);
+    height: 32px;
+    margin: clamp(18px, 1.8vw, 26px) auto 0;
+    border-radius: 9px;
+    border: 1px solid rgba(250, 240, 208, 0.55);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.40);
+    background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='14' viewBox='0 0 13 14'%3E%3Cpath d='M3 2l5 5-5 5' fill='none' stroke='%23FAF0D0' stroke-opacity='0.75' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 10px 50% / 13px 14px space no-repeat,
+        rgba(255, 250, 235, 0.10);
+}
+.cta-section .cta-section__sub {
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 10px rgba(30, 18, 0, 0.55);
+}
+
 /* aviso de cookies: as cores ficam no próprio js/medicao.js */
