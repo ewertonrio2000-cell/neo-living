@@ -1,14 +1,14 @@
 /* =========================================================
-   NEO.LIVING — PALETA 60 / 30 / 10 (15/12/2026; proposta em neo-living-marketing-os/docs/_proposals/paleta-60-30-10-2026-12)
-   60% Preto · 30% Cinza Seagrass · 10% Amarelo (ações e realces) + Dourado/Latão (filetes e detalhes)
-   Só cor: nenhum espaçamento, tamanho ou fonte muda aqui.
+   NEO.LIVING — PALETA 60 / 30 / 10 (15/12/2026, revista em 17/12/2026; propostas em neo-living-marketing-os/docs/_proposals/paleta-60-30-10-2026-12 e ouro-skrappa-2026-12)
+   60% Preto · 30% Ouro (amarelo + dourado, folha metálica nas faixas) · 10% Amarelo vivo (ações e realces sobre o preto)
+   Cor e acabamento: além das cores, aqui ficam os cards de vidro sobre o ouro (canto, borda, sombra). Fonte não muda aqui.
    Carregado por último em todas as páginas; para voltar à paleta anterior, basta tirar o <link>.
    ========================================================= */
 
 :root {
     /* paleta-base */
     --neo-preto:        #0A0A0A;   /* 60% */
-    --neo-cinza:        #A3B2AC;   /* 30% — Seagrass Grey, tirado da referência */
+    --neo-cinza:        #A3B2AC;   /* (antigo 30%; desde 17/12 as faixas são em ouro — ver abaixo) */
     --neo-cinza-claro:  #B4C1BC;   /* superfícies sobre o cinza */
     --neo-amarelo:      #F2C12E;   /* 10% — ações e realces (só sobre preto) */
     --neo-dourado:      #A8813A;   /* 10% — Latão: filetes, molduras, índices */
@@ -39,26 +39,59 @@
 
 html { color-scheme: dark; }
 
-/* ---------- 30% — faixas em cinza Seagrass (texto preto) ---------- */
+/* ---------- 30% — faixas em OURO (17/12/2026: amarelo + dourado no lugar do cinza Seagrass) ----------
+   Referência do operador: folha de ouro metálica + estudo "Gold Study"
+   (Antique #8C6010 · Gold #C89020 · Bright #E0B840 · Pale #F0D890 · Cream #FAF0D0 · Dark #5A3C08).
+   Folha de ouro = degradê diagonal com brilho claro no alto e sombra quente embaixo.
+   O tom mais escuro do degradê (#B07A18) ainda dá 5,6:1 com o texto preto. */
 .cta-section,
 .site-footer,
 .pillars-section,
 .diferenciais-section,
 .concept-blocks,
 .hl > .cat-drawer {
-    background-color: var(--neo-cinza);
+    background:
+        radial-gradient(ellipse 60% 70% at 18% 12%, rgba(250, 240, 208, 0.55), transparent 60%),
+        radial-gradient(ellipse 50% 60% at 82% 88%, rgba(140, 96, 16, 0.35), transparent 65%),
+        linear-gradient(125deg, #B07A18 0%, #C89020 22%, #E0B840 48%, #D4A535 70%, #B8841E 100%);
+    background-color: #C89020;
     color: #0A0A0A;
-    --bg-deep: #A3B2AC;
-    --bg-deeper: #A3B2AC;
-    --bg-surface: #B4C1BC;
+    --bg-deep: #C89020;
+    --bg-deeper: #C89020;
+    --bg-surface: rgba(250, 240, 208, 0.16);
     --text-primary: #0A0A0A;
-    --text-secondary: #26302E;   /* 6,2:1 sobre o cinza */
-    --text-muted: #354040;       /* 4,9:1 */
-    --accent-amber: #4A3712;     /* dourado-bronze legível sobre o cinza */
-    --accent-line: rgba(10, 10, 10, 0.22);
-    --accent-line-soft: rgba(10, 10, 10, 0.14);
+    --text-secondary: #2A1C04;   /* ouro escuro: 6,9:1 sobre o #C89020 */
+    --text-muted: #3D2A06;       /* 4,9:1 */
+    --accent-amber: #3A2705;     /* filetes e rótulos em ouro escuro */
+    --accent-line: rgba(42, 28, 4, 0.30);
+    --accent-line-soft: rgba(42, 28, 4, 0.16);
 }
-/* no cinza, o amarelo não aparece (1,3:1): o botão é preto com a letra amarela (11,7:1) */
+/* no ouro, as caixas deixam a folha aparecer: fundo transparente e cards de VIDRO
+   (como o card "Featured" da referência: vidro claro, borda de luz, canto arredondado) */
+.pillars-section,
+.diferenciais-section,
+.concept-blocks { --bg-deeper: transparent; }
+.pillars-section .pillars-grid {
+    gap: clamp(14px, 1.6vw, 22px);
+    background: transparent;
+    border: 0;
+}
+.pillars-section .pillar-card,
+.diferenciais-section .diferencial-card {
+    background: linear-gradient(160deg, rgba(250, 240, 208, 0.30), rgba(250, 240, 208, 0.06) 55%, rgba(250, 240, 208, 0.14));
+    border: 1px solid rgba(250, 240, 208, 0.62);
+    border-radius: 22px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 18px 44px rgba(90, 60, 8, 0.22);
+    -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+}
+.diferenciais-section .diferencial-card { padding: var(--space-md) var(--space-md) var(--space-lg); }
+.pillars-section .pillar-card:hover,
+.diferenciais-section .diferencial-card:hover {
+    background: linear-gradient(160deg, rgba(250, 240, 208, 0.42), rgba(250, 240, 208, 0.12) 55%, rgba(250, 240, 208, 0.22));
+}
+
+/* no ouro, o amarelo não aparece: o botão é preto com a letra amarela (11,7:1) */
 .cta-section .btn-primary,
 .site-footer .btn-primary {
     background-color: #0A0A0A;
@@ -187,5 +220,29 @@ a.contact-direct__value:hover,
 .pmodal__tagline,
 .pmodal__desc p { color: #A3B2AC; }
 .pmodal__specs dt { color: #7E8C87; }
+
+/* ---------- MAIS AMARELO (17/12/2026, pedido do operador) ----------
+   No preto, o acento deixa de ser o dourado e passa a ser o amarelo:
+   filetes, índices, rótulos de seção, setas e molduras. Nas faixas cinza
+   o acento continua bronze (o amarelo some no cinza: 1,3:1).
+   Amarelo sobre o preto: 11,7:1. */
+:root,
+.section--dark,
+.hero.hero--editorial {
+    --accent-amber: #F2C12E;
+    --accent-amber-soft: #F2C12E;
+}
+/* rótulos de seção ("_ Destaques", "_ Steps"...): amarelo no preto, bronze no cinza */
+.t-eyebrow { color: var(--accent-amber); }
+/* números do hero e o fio entre eles */
+.hero--editorial__metrics .value small { color: var(--neo-amarelo); }
+.hero--editorial__metrics li { border-left-color: var(--neo-amarelo); }
+/* cards do Highlights: índice, seta do "ver projeto" e categoria aberta */
+.hc__idx { color: var(--neo-amarelo); }
+.hc__ver i { background: var(--neo-amarelo); }
+.hc__ver i::after { border-top-color: var(--neo-amarelo); border-right-color: var(--neo-amarelo); }
+.hc[data-cat].is-open .hc__ver b { color: var(--neo-amarelo); }
+/* ficha de projeto: os dourados fixos viram amarelo */
+.pmodal__nav:hover { color: var(--neo-amarelo); }
 
 /* aviso de cookies: as cores ficam no próprio js/medicao.js */

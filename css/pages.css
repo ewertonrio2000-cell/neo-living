@@ -3334,13 +3334,31 @@ html[data-theme="light"] .hero.hero--editorial {
 .hero--editorial .fp-canvas { z-index: 6; opacity: 0.55; }
 
 /* =========================================================
-   TÍTULOS DE SEÇÃO — traçado vazado dourado em volta do nome
+   TÍTULOS DE SEÇÃO — traço amarelo à mão (17/12/2026, desenho do operador)
+   No lugar da moldura quadrada: uma linha que nasce um pouco antes do título,
+   corre ondulada por baixo dele e, no fim, sobe pela direita até a metade da
+   altura, sem fechar. Espessura fixa de 3px em qualquer tamanho
+   (vector-effect: non-scaling-stroke); a cor vem do token por máscara.
    ========================================================= */
 .t-frame {
+    position: relative;
     display: inline-block;
     padding: 8px 22px 6px;
-    border: 1px solid var(--accent-amber);
+    border: 0;
     background: transparent;
+}
+
+.t-frame::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -6px;
+    right: -8px;
+    bottom: -0.22em;
+    pointer-events: none;
+    background-color: var(--neo-amarelo, #F2C12E);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0.3 80.7C4 80.4 8.5 80.2 11 81C13 82 13.5 85 17 86L42.5 87.2C45 87.2 45.8 84.6 48 84.4L58.5 84.4C61 84.6 61.5 93 65 93.4C72 92.6 80 92.2 87 92.7C92 93.4 95 98 97.2 95.6C98.8 93.6 99.2 75 99.6 42' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0.3 80.7C4 80.4 8.5 80.2 11 81C13 82 13.5 85 17 86L42.5 87.2C45 87.2 45.8 84.6 48 84.4L58.5 84.4C61 84.6 61.5 93 65 93.4C72 92.6 80 92.2 87 92.7C92 93.4 95 98 97.2 95.6C98.8 93.6 99.2 75 99.6 42' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 
 /* =========================================================
@@ -4193,3 +4211,31 @@ html[data-theme="light"] .hero.hero--editorial {
 }
 
 .t-frame.t-secao { padding: 0.2em 0.42em 0.12em; }
+
+/* =========================================================
+   WT SKRAPPA SÓ NOS TÍTULOS (17/12/2026)
+   Os tokens de título apontam para a Skrappa; os textos pequenos que usavam
+   esses tokens (rótulos, índices, complementos e "ver projeto" dos cards)
+   continuam em Oswald, que lê melhor em tamanho pequeno e espaçado.
+   ========================================================= */
+.hc__idx,
+.hc__cat,
+.hc__c,
+.hc__ver b,
+.incorp-manifesto__idx,
+.hero--editorial__metrics .value small {
+    font-family: var(--font-body);
+}
+/* a Skrappa já tem espaçamento óptico: os títulos não precisam de espaçamento negativo */
+/* em maiúsculas as letras da Skrappa encostam: um respiro leve */
+.t-h1, .t-h2, .t-display, .t-prata, .hc__p, .step-card__title, .concept-card__title, .project-hero__name { letter-spacing: 0.03em; }
+/* títulos pequenos em Skrappa (16–22px): um respiro entre as letras para ler bem */
+.pillar-card__title,
+.diferencial-card__title,
+.founders-in__item,
+.contact-form-wrap__title { letter-spacing: 0.03em; }
+/* celular: a Skrappa é mais larga que a Oswald — o título de seção cabe em uma linha
+   e o traço amarelo acompanha o tamanho do texto */
+@media (max-width: 600px) {
+    .t-secao { font-size: clamp(1.5rem, 8.2vw, 2.25rem); }
+}

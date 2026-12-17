@@ -14,6 +14,18 @@
     font-display: swap;
 }
 
+/* Títulos (decisão do operador, 17/12/2026): WT Skrappa Reasonable (WiseType, Jacob Wise).
+   Fonte comercial — o arquivo só vai para o ar com a licença web comprada; sem ele, os títulos voltam para Oswald.
+   Um só peso: declarado de 100 a 900 para o navegador não engrossar a letra por conta própria.
+   O "a" quadrado depois de "r" vem do recurso calt da fonte (ligado por padrão). */
+@font-face {
+    font-family: 'WT Skrappa';
+    src: url('../assets/fonts/WTSkrappa-Reasonable.otf') format('opentype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 @font-face {
     font-family: 'Josefin Sans';
     src: url('../assets/fonts/JosefinSans-variable.woff') format('woff');
@@ -57,8 +69,8 @@
     --text-watermark-strong: rgba(0, 0, 0, 0.07);
 
     /* ---------- TYPOGRAPHY ---------- */
-    --font-condensed: 'Oswald', 'Josefin Sans', -apple-system, sans-serif;         /* Display / títulos */
-    --font-display:   'Oswald', 'Josefin Sans', -apple-system, sans-serif;         /* Headlines de seção */
+    --font-condensed: 'WT Skrappa', 'Oswald', -apple-system, sans-serif;           /* Display / títulos */
+    --font-display:   'WT Skrappa', 'Oswald', -apple-system, sans-serif;           /* Headlines de seção */
     --font-body:      'Oswald', 'Jost', -apple-system, sans-serif;                 /* Parágrafos / labels */
     --font-serif:     'Oswald', 'Josefin Sans', -apple-system, sans-serif;         /* Acentos editoriais */
 
