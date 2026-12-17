@@ -494,4 +494,33 @@ a.contact-direct__value:hover,
     text-shadow: 0 1px 10px rgba(30, 18, 0, 0.55);
 }
 
+/* Three-Step na folha de ouro (17/12/2026, v3): mesma faixa do "Pronto para um projeto";
+   a foto P&B, o véu preto e as palavras "one two three" saem; título preto e linha em ouro escuro */
+.process-section,
+.dark-band .process-section {
+    background:
+        linear-gradient(115deg, rgba(250, 240, 208, 0.32) 0%, rgba(240, 216, 144, 0.18) 40%, rgba(224, 184, 64, 0.10) 100%),
+        var(--folha-ouro) center / cover no-repeat,
+        #C89020;
+    color: #0A0A0A;
+    --text-primary: #0A0A0A;
+    --text-secondary: #2A1C04;
+    --accent-amber: #3A2705;
+}
+.process-section__media,
+.process-section__overlay,
+.process-watermark { display: none; }
+.process-section .t-prata,
+.process-section .t-prata.fade-in.is-visible {
+    background: none;
+    color: #0A0A0A;
+    -webkit-text-fill-color: #0A0A0A;
+    filter: none;
+}
+.process-section .t-frame::after {
+    background:
+        linear-gradient(100deg, transparent 42%, rgba(250, 240, 208, 0.85) 47.5%, #FFFFFF 50%, rgba(250, 240, 208, 0.85) 52.5%, transparent 58%) 100% 0 / 300% 100% no-repeat,
+        linear-gradient(90deg, #2A1C04 0%, #5A3C08 50%, #8C6010 100%);
+}
+
 /* aviso de cookies: as cores ficam no próprio js/medicao.js */

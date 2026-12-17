@@ -4252,7 +4252,9 @@ html[data-theme="light"] .hero.hero--editorial {
 .t-frame,
 .t-frame.t-secao { padding: 0 0 0.2em 0; }
 
-.t-frame::after {
+.t-frame::after,
+.hero--editorial__pill::after,
+.cta-section .btn-primary::after {
     --traco: 3px;
     --curva: 18px;
     --subida: 0.62em;
@@ -4288,7 +4290,9 @@ html[data-theme="light"] .hero.hero--editorial {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .t-frame::after { animation: none; background-position: 50% 0, 0 0; }
+    .t-frame::after,
+    .hero--editorial__pill::after,
+    .cta-section .btn-primary::after { animation: none; background-position: 50% 0, 0 0; }
 }
 
 /* =========================================================
@@ -4319,9 +4323,6 @@ html[data-theme="light"] .hero.hero--editorial {
     .destaques__head > *,
     .services-section__head > * { margin-left: 5cqw; }
 }
-/* Three-Step: o título começa onde começa o texto dentro dos cards */
-.process-section__inner { --pad-card: clamp(24px, 2.6vw, 40px); }
-.process-section__head > * { margin-left: var(--pad-card); }
 
 /* =========================================================
    CARDS DE VIDRO NEUTRO (17/12/2026)
@@ -4348,4 +4349,94 @@ html[data-theme="light"] .hero.hero--editorial {
         inset 0 -1px 0 rgba(255, 255, 255, 0.06),
         inset 0 0 44px rgba(255, 255, 255, 0.05);
     background: linear-gradient(115deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 20%, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, 0) 72%, rgba(255, 255, 255, 0.05) 100%);
+}
+
+/* =========================================================
+   HERO, THREE-STEP E BOTÃO NA MESMA COLUNA DO SITE (17/12/2026, v3)
+   A coluna é a do Highlights: 24px de margem na tela, até 1880px de largura,
+   e o texto recuado 3,4% dela (o mesmo recuo do título dentro do card).
+   ========================================================= */
+.hero.hero--editorial {
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+}
+.hero--editorial__top,
+.hero--editorial__stage {
+    max-width: 1880px;
+    margin-left: auto;
+    margin-right: auto;
+    container-type: inline-size;
+}
+.hero--editorial__intro { margin-left: 3.4cqw; }
+.hero--editorial__brand { padding: 0 3.4cqw; }
+.hero-brand-split .hero--editorial__concept { margin-right: 0; }
+
+/* selo "Atelier de Arquitetura": sai a pílula, entra a linha de ouro com brilho */
+.hero--editorial__pill {
+    position: relative;
+    padding: 0 0 12px;
+    border: 0;
+    border-radius: 0;
+}
+.hero--editorial__pill::after {
+    --traco: 2px;
+    --curva: 12px;
+    --subida: 22px;
+    left: 0;
+    right: -14px;
+    bottom: 0;
+    height: var(--subida);
+}
+
+/* botão "Iniciar conversa": maior, com a linha de ouro correndo por baixo do texto */
+.cta-section .btn-primary {
+    padding: 24px 52px 30px;
+    font-size: 0.9375rem;
+    gap: 16px;
+}
+.cta-section .btn-primary::after {
+    --traco: 2px;
+    --curva: 12px;
+    --subida: 26px;
+    left: 52px;
+    right: 28px;
+    bottom: 13px;
+    height: var(--subida);
+}
+
+/* Three-Step: mesma coluna, título no recuo do card e cards maiores */
+.process-section {
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+}
+.process-section__inner {
+    max-width: 1880px;
+    padding-left: 0;
+    padding-right: 0;
+    container-type: inline-size;
+    --pad-card: 3.4cqw;
+}
+.process-section__head > * { margin-left: 3.4cqw; }
+.process-grid { gap: clamp(16px, 1.6vw, 28px); }
+.process-grid .step-card {
+    min-height: clamp(340px, 23vw, 460px);
+    padding-top: clamp(32px, 3cqw, 56px);
+}
+.process-grid .step-card__title { font-size: clamp(1.5rem, 1.9vw, 2.25rem); }
+.process-grid .step-card__desc { font-size: clamp(1rem, 1.05vw, 1.1875rem); line-height: 1.55; max-width: 36ch; }
+
+@media (max-width: 1100px) {
+    .hero--editorial__intro,
+    .process-section__head > * { margin-left: 3.6cqw; }
+    .hero--editorial__brand { padding: 0 3.6cqw; }
+    .process-section__inner { --pad-card: 3.6cqw; }
+}
+@media (max-width: 768px) {
+    .hero.hero--editorial,
+    .process-section { padding-left: var(--space-sm); padding-right: var(--space-sm); }
+    .hero--editorial__intro,
+    .process-section__head > * { margin-left: 5cqw; }
+    .hero--editorial__brand { padding: 0 5cqw; }
+    .process-section__inner { --pad-card: 5cqw; }
+    .process-grid .step-card { min-height: 0; }
 }
