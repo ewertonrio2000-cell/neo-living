@@ -29,10 +29,11 @@
 
     <link rel="preload" href="assets/fonts/Oswald-variable.ttf" as="font" type="font/ttf" crossorigin>
 
-    <link rel="stylesheet" href="css/globals.css?v=20261217d">
+    <link rel="stylesheet" href="css/globals.css?v=20261219a">
     <link rel="stylesheet" href="css/components.css?v=20261105a">
-    <link rel="stylesheet" href="css/pages.css?v=20261217d">
-    <link rel="stylesheet" href="css/paleta.css?v=20261217d">
+    <link rel="stylesheet" href="css/pages.css?v=20261219a">
+    <link rel="stylesheet" href="css/paleta.css?v=20261219a">
+    <link rel="stylesheet" href="css/v4.css?v=20261219a">
 </head>
 <body>
     <!-- Header (injected) -->
@@ -40,12 +41,13 @@
 
     <main>
         <!-- ============================================
-             SECTION 1 — HERO EDITORIAL
-             Tipografia condensada + casa sobreposta (3D parallax)
+             ABERTURA (19/12/2026, revisão do Alexandre)
+             Imagem horizontal inteira em cima; embaixo a faixa preta com
+             NEO.LIVING e o subtítulo. DSGN & LIFESTYLE sobe e diminui, com
+             transparência; a gota da marca fecha a composição.
              ============================================ -->
-        <section class="hero hero--editorial" data-fingerprint="dark">
-            <!-- Vídeo de fundo cobrindo o hero inteiro -->
-            <figure class="hero--editorial__house hero--editorial__house--cutout hero--editorial__house--video">
+        <section class="nl4-hero">
+            <div class="nl4-hero__tela" data-fingerprint="veil">
                 <div class="hero-video" aria-hidden="true">
                     <!-- 8 clipes em fusão contínua (o grade fosco já vem embutido nos arquivos);
                          05/11: saíram hero-2b e hero-4b, entraram hero-8 a hero-11 -->
@@ -74,307 +76,110 @@
                         <source src="assets/videos/hero-11.mp4" type="video/mp4">
                     </video>
                 </div>
-            </figure>
-
-            <div class="hero--editorial__top">
-                <div class="hero--editorial__intro">
-                    <span class="hero--editorial__pill">_ Atelier de Arquitetura · Rio de Janeiro</span>
-                    <p class="hero--editorial__lede">
-                        Arquitetura autoral, residências de alto padrão e incorporações assinadas em sistema Full-Service — do conceito autoral à execução total.
-                    </p>
-                </div>
-            </div>
-
-            <div class="hero--editorial__stage">
-                <div class="hero--editorial__brand hero-brand-split">
-                    <h1 class="hero-title-split">
-                        <span class="hero-title-split__line hero-title-split__line--left">DSGN &amp;</span>
-                        <span class="hero-title-split__line hero-title-split__line--left">LIFESTYLE</span>
-                        <span class="hero-title-split__line hero-title-split__line--right">NEO.LIVING</span>
-                    </h1>
-                    <p class="hero--editorial__concept">
-                        <strong>NEO</strong> significa <em>novo</em>; <strong>LIVING</strong> remete a viver e habitar. Combinados com luxo, apontam para uma nova forma <strong>premium</strong> de morar.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============================================
-             HIGHLIGHTS PROJECTS — cards horizontais NEO.LIVING (16 projetos),
-             um embaixo do outro, quase na largura toda da tela.
-             Cada card segue a identidade dos cards da marca: foto do projeto,
-             película em degradê inclinado do lado do título, Oswald com o
-             complemento em minúscula e a PALAVRA principal em maiúscula, e a
-             cunha branca de contraste com o fio de latão na base.
-             Cards ímpares: título à esquerda; pares: espelhados à direita.
-             ============================================ -->
-        <section class="destaques section--dark" id="destaques" aria-label="Highlights Projects" data-fingerprint="dark">
-            <div class="destaques__head">
-                <p class="t-eyebrow">_ Destaques</p>
-                <h2 class="t-h2 t-frame t-prata t-secao">Highlights Projects</h2>
-            </div>
-            <div class="hl" role="list">
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=horizon-joa" data-cursor="Ver projeto" aria-label="Horizon Joá" style="--fx:50%;--fy:48%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/horizon-joa-portaria-1920.jpg" srcset="assets/images/destaques/horizon-joa-portaria-1920.jpg 1920w, assets/images/destaques/horizon-joa-portaria-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Horizon Joá" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">01</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">são conrado · rj</span><span class="hc__p">Horizon Joá</span><span class="hc__c">residência sobre a floresta</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Horizon Joá · São Conrado</b><small>rua iposeira · são conrado · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=cobertura-costa-del-sol" data-cursor="Ver projeto" aria-label="Costa del Sol" style="--fx:50%;--fy:58%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/costa-del-sol-1920.jpg" srcset="assets/images/destaques/costa-del-sol-1920.jpg 1920w, assets/images/destaques/costa-del-sol-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Costa del Sol" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">02</span><span class="hc__cat">interior design</span></span>
-                    <span class="hc__tit"><span class="hc__c">cobertura</span><span class="hc__p">Costa del Sol</span><span class="hc__c">beira-mar · barra</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Costa del Sol · Barra</b><small>av. lúcio costa · barra · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=retrofit-nascimento-silva" data-cursor="Ver projeto" aria-label="Nascimento Silva 543" style="--fx:50%;--fy:45%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/nascimento-silva-543-1920.jpg" srcset="assets/images/destaques/nascimento-silva-543-1920.jpg 1920w, assets/images/destaques/nascimento-silva-543-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Nascimento Silva 543" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">03</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">ipanema · nascimento silva</span><span class="hc__p">543</span><span class="hc__c">retrofit residencial</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Nascimento Silva 543 · Ipanema</b><small>ipanema · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=barao-da-torre" data-cursor="Ver projeto" aria-label="Barão da Torre" style="--fx:50%;--fy:74%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/barao-da-torre-1920.jpg" srcset="assets/images/destaques/barao-da-torre-1920.jpg 1920w, assets/images/destaques/barao-da-torre-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Barão da Torre" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">04</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">ipanema</span><span class="hc__p">Barão da Torre</span><span class="hc__c">retrofit residencial</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Barão da Torre · Ipanema</b><small>ipanema · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=retrofit-chopin" data-cursor="Ver projeto" aria-label="Edifício Chopin" style="--fx:50%;--fy:66%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/chopin-1920.jpg" srcset="assets/images/destaques/chopin-1920.jpg 1920w, assets/images/destaques/chopin-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Edifício Chopin" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">05</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">edifício</span><span class="hc__p">Chopin</span><span class="hc__c">retrofit · avenida atlântica</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Edifício Chopin · Copacabana</b><small>copacabana · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=life-house-itanhanga" data-cursor="Ver projeto" aria-label="Life.House" style="--fx:50%;--fy:62%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/life-house-1920.jpg" srcset="assets/images/destaques/life-house-1920.jpg 1920w, assets/images/destaques/life-house-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Life.House" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">06</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">itanhangá golf</span><span class="hc__p">Life.House</span><span class="hc__c">casa-refúgio · slow living</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Life.House · Itanhangá</b><small>itanhangá · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=reserva-pedra-bonita" data-cursor="Ver projeto" aria-label="Reserva Pedra Bonita" style="--fx:50%;--fy:52%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/pedra-bonita-1920.jpg" srcset="assets/images/destaques/pedra-bonita-1920.jpg 1920w, assets/images/destaques/pedra-bonita-grande.jpg 2000w" sizes="(max-width: 768px) 100vw, 96vw" alt="Reserva Pedra Bonita" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">07</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">reserva</span><span class="hc__p">Pedra Bonita</span><span class="hc__c">casas contemporâneas · são conrado</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Reserva Pedra Bonita · São Conrado</b><small>são conrado · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=casa-zayed" data-cursor="Ver projeto" aria-label="Casa Zayed" style="--fx:50%;--fy:58%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/zayed-1920.jpg" srcset="assets/images/destaques/zayed-1920.jpg 1920w, assets/images/destaques/zayed-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Casa Zayed" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">08</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">casa</span><span class="hc__p">Zayed</span><span class="hc__c">residência contemporânea</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Casa Zayed</b><small>residencial</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=casa-quebra-mar" data-cursor="Ver projeto" aria-label="Casa Quebra-Mar" style="--fx:55%;--fy:55%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/quebra-mar-1920.jpg" srcset="assets/images/destaques/quebra-mar-1920.jpg 1920w, assets/images/destaques/quebra-mar-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Casa Quebra-Mar" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">09</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">casa</span><span class="hc__p">Quebra-Mar</span><span class="hc__c">de frente para o mar</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Casa Quebra-Mar</b><small>residencial</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=retrofit-epitacio-pessoa" data-cursor="Ver projeto" aria-label="Epitácio Pessoa 800" style="--fx:50%;--fy:55%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/epitacio-800-1920.jpg" srcset="assets/images/destaques/epitacio-800-1920.jpg 1920w, assets/images/destaques/epitacio-800-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Epitácio Pessoa 800" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">10</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">ipanema · epitácio pessoa</span><span class="hc__p">800</span><span class="hc__c">retrofit sobre a lagoa</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Epitácio Pessoa 800 · Ipanema</b><small>ipanema · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=forest-life" data-cursor="Ver projeto" aria-label="Forest Life" style="--fx:45%;--fy:50%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/forest-life-1920.jpg" srcset="assets/images/destaques/forest-life-1920.jpg 1920w, assets/images/destaques/forest-life-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Forest Life" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">11</span><span class="hc__cat">hotel design</span></span>
-                    <span class="hc__tit"><span class="hc__c">hospitalidade</span><span class="hc__p">Forest Life</span><span class="hc__c">refúgio na mata</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Forest Life · Rio de Janeiro</b><small>rio de janeiro · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=retrofit-nova-joatinga" data-cursor="Ver projeto" aria-label="Nova Joatinga" style="--fx:50%;--fy:48%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/nova-joatinga-1920.jpg" srcset="assets/images/destaques/nova-joatinga-1920.jpg 1920w, assets/images/destaques/nova-joatinga-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Nova Joatinga" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">12</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">retrofit</span><span class="hc__p">Nova Joatinga</span><span class="hc__c">endereço icônico carioca</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Nova Joatinga · Joatinga</b><small>joatinga · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=casa-capuri" data-cursor="Ver projeto" aria-label="Casa Capuri" style="--fx:50%;--fy:70%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/capuri-1920.jpg" srcset="assets/images/destaques/capuri-1920.jpg 1920w, assets/images/destaques/capuri-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Casa Capuri" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">13</span><span class="hc__cat">casas contemporâneas</span></span>
-                    <span class="hc__tit"><span class="hc__c">casa</span><span class="hc__p">Capuri</span><span class="hc__c">linhas puras</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Casa Capuri</b><small>residencial</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=hotel-nacional" data-cursor="Ver projeto" aria-label="Hotel Nacional" style="--fx:50%;--fy:50%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/hotel-nacional-1920.jpg" srcset="assets/images/destaques/hotel-nacional-1920.jpg 1920w, assets/images/destaques/hotel-nacional-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Hotel Nacional" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">14</span><span class="hc__cat">hotel design</span></span>
-                    <span class="hc__tit"><span class="hc__c">são conrado</span><span class="hc__p">Hotel Nacional</span><span class="hc__c">art gallery · café · lounge</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Hotel Nacional · São Conrado</b><small>são conrado · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=cobertura-triplex-lagoa" data-cursor="Ver projeto" aria-label="Triplex Lagoa" style="--fx:50%;--fy:55%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/triplex-lagoa-1920.jpg" srcset="assets/images/destaques/triplex-lagoa-1920.jpg 1920w, assets/images/destaques/triplex-lagoa-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Triplex Lagoa" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">15</span><span class="hc__cat">retrofits</span></span>
-                    <span class="hc__tit"><span class="hc__c">cobertura triplex</span><span class="hc__p">Lagoa</span><span class="hc__c">retrofit em três níveis</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Triplex Lagoa · Lagoa</b><small>lagoa · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" data-project href="project.html?id=riserva-uno" data-cursor="Ver projeto" aria-label="Riserva Uno" style="--fx:50%;--fy:55%">
-                    <span class="hc__midia" aria-hidden="true"><img class="hc__foto" src="assets/images/destaques/riserva-uno-1920.jpg" srcset="assets/images/destaques/riserva-uno-1920.jpg 1920w, assets/images/destaques/riserva-uno-grande.jpg 3840w" sizes="(max-width: 768px) 100vw, 96vw" alt="Riserva Uno" loading="lazy" decoding="async"><span class="hc__bw"></span></span>
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">16</span><span class="hc__cat">interior design</span></span>
-                    <span class="hc__tit"><span class="hc__c">barra da tijuca</span><span class="hc__p">Riserva Uno</span><span class="hc__c">interiores contemporâneos</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Riserva Uno · Barra da Tijuca</b><small>barra da tijuca · rj</small></span><span class="hc__ver"><b>ver projeto</b><i aria-hidden="true"></i></span></span>
-                </a>
-            </div>
-        </section>
-
-        <!-- ============================================
-             SECTION 2 — ALL SERVICES (4 columns + watermark)
-             ============================================ -->
-        <!-- Faixa escura contínua: Our Practice + Three-Step compartilham
-             o mesmo fundo e UM único canvas do efeito (sem emenda) -->
-        <div class="dark-band section--dark" data-fingerprint="dark">
-        <section class="services-section">
-            <div class="container">
-                <div class="services-section__head fade-in">
-                    <p class="t-eyebrow services-section__eyebrow">_ What we provide</p>
-                    <h2 class="t-h1 t-frame services-section__heading t-prata t-secao">Our Practice</h2>
-                    <p class="t-body services-section__intro">
-                        Quatro frentes integradas dentro de um único atelier — do conceito autoral à entrega completa.
-                    </p>
-                </div>
-            </div>
-            <!-- cards horizontais NEO.LIVING, um embaixo do outro (mesmo padrão do Highlights) -->
-            <div class="hl hl--practice" role="list">
-                <a class="hc fade-in" role="listitem" href="work-profile.html" data-cursor="Saiba mais" aria-label="Arquitetura contemporânea" style="--fx:50%;--fy:55%">
-                    <img class="hc__foto" src="assets/images/practice/arquitetura-master-house.jpg" alt="Arquitetura contemporânea" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">01</span><span class="hc__cat">our practice</span></span>
-                    <span class="hc__tit"><span class="hc__c">arquitetura</span><span class="hc__p">Contemporânea</span><span class="hc__c">residencial e corporativo premium · design autoral</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Master.House · São Conrado</b><small>projeto em destaque</small></span><span class="hc__ver"><b>saiba mais</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="incorporacoes.html" data-cursor="Saiba mais" aria-label="Incorporações" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/practice/incorporacoes-studios-sao-conrado.jpg" alt="Incorporações" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">02</span><span class="hc__cat">our practice</span></span>
-                    <span class="hc__tit"><span class="hc__c">empreendimentos de alto padrão</span><span class="hc__p">Incorporações</span><span class="hc__c">para investir, viver e inovar</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Prime Design Studios · São Conrado</b><small>projeto em destaque</small></span><span class="hc__ver"><b>saiba mais</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="head-designers.html" data-cursor="Saiba mais" aria-label="Head Designers" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/practice/head-designers-kult.jpg" alt="Head Designers" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">03</span><span class="hc__cat">our practice</span></span>
-                    <span class="hc__tit"><span class="hc__c">arquitetura assinada</span><span class="hc__p">Head Designers</span><span class="hc__c">alexandre ribeiro &amp; h. natacha weibel · +1000 projetos</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>KULT Lifestyle Club · Rio de Janeiro</b><small>projeto em destaque</small></span><span class="hc__ver"><b>saiba mais</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="execucao-full.html" data-cursor="Saiba mais" aria-label="Execução Full" style="--fx:50%;--fy:55%">
-                    <img class="hc__foto" src="assets/images/practice/execucao-full-gym.jpg" alt="Execução Full" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">04</span><span class="hc__cat">our practice</span></span>
-                    <span class="hc__tit"><span class="hc__c">do conceito à entrega</span><span class="hc__p">Execução Full</span><span class="hc__c">um sistema integrado sob um único núcleo</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Gym · Private Training Club</b><small>projeto em destaque</small></span><span class="hc__ver"><b>saiba mais</b><i aria-hidden="true"></i></span></span>
-                </a>
-            </div>
-        </section>
-
-        <!-- ============================================
-             SECTION 3 — PROCESS (3 steps)
-             ============================================ -->
-        <section class="process-section">
-            <div class="process-section__media" data-parallax="0.2">
-                <img src="assets/images/chopin.png" alt="" loading="lazy">
-            </div>
-            <div class="process-section__overlay"></div>
-
-            <div class="process-watermark" data-drift="1" aria-hidden="true">
-                <span>one</span>
-                <span>two</span>
-                <span>three</span>
-            </div>
-
-            <div class="process-section__inner">
-                <div class="process-section__head fade-in">
-                    <p class="t-eyebrow" style="margin-bottom: 16px;">_ Steps</p>
-                    <h2 class="t-h1 t-frame t-prata t-secao">Three-Step Process</h2>
-                </div>
-
-                <div class="process-grid">
-                    <article class="step-card fade-in fade-in-delay-1">
-                        <span class="step-card__num">01</span>
-                        <h3 class="step-card__title">Conceito &amp; Planejamento</h3>
-                        <p class="step-card__desc">
-                            Definimos visão, lifestyle e DNA do projeto. Mapa criativo, cronograma e estratégia formulados antes do primeiro traço.
+                <div class="nl4-col nl4-hero__topo">
+                    <div class="nl4-in nl4-hero__intro">
+                        <p class="nl4-selo nl4-linha">Studio de Arquitetura Contemporânea · Rio de Janeiro</p>
+                        <p class="nl4-hero__lede">
+                            <span class="nl4-hero__boasvindas">Bem-vindo à Neo.Living e às Novas Formas de Viver</span>
+                            <span>Arquitetura Autoral, Projetos de Alto Padrão e</span>
+                            <span>Incorporações Assinadas em Sistema Full-Service</span>
+                            <span>— do Conceito Avant Garde à Execução Total</span>
                         </p>
-                    </article>
-
-                    <article class="step-card fade-in fade-in-delay-2">
-                        <span class="step-card__num">02</span>
-                        <h3 class="step-card__title">Design &amp; Desenvolvimento</h3>
-                        <p class="step-card__desc">
-                            Soluções arquitetônicas, engenharia, materiais e detalhamento técnico — o projeto ganha precisão milimétrica.
-                        </p>
-                    </article>
-
-                    <article class="step-card fade-in fade-in-delay-3">
-                        <span class="step-card__num">03</span>
-                        <h3 class="step-card__title">Execução &amp; Entrega</h3>
-                        <p class="step-card__desc">
-                            Sistema Full-Service: gerimos a obra, mobiliário e ambientação. Você recebe o projeto pronto para viver.
-                        </p>
-                    </article>
+                    </div>
+                </div>
+                <div class="nl4-col nl4-hero__dsgn" aria-hidden="true">
+                    <div class="nl4-in"><span>DSGN &amp;</span><span>LIFESTYLE</span></div>
+                </div>
+            </div>
+            <div class="nl4-hero__faixa" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.22">
+                <span class="nl4-gota nl4-hero__gota" aria-hidden="true"></span>
+                <div class="nl4-col">
+                    <div class="nl4-in nl4-hero__marca">
+                        <h1><span class="sr-only">DSGN &amp; Lifestyle · </span>NEO.LIVING</h1>
+                        <p>Design Inteligente para Proporcionar Experiência Inovadora <br>e Conectada de Viver</p>
+                    </div>
                 </div>
             </div>
         </section>
-        </div><!-- /dark-band -->
 
         <!-- ============================================
-             SECTION 6 — MANIFESTO
+             FAIXA PRETA — três destaques + Project Highlights (20 projetos)
+             Trama em escala maior. Os cards ficam grudados num bloco fino;
+             ao passar o mouse a foto ganha um tom (azul ou amarelo) e some
+             em degradê até o meio, e o nome acende na cor oposta.
              ============================================ -->
-        <section class="manifesto-section section--dark" data-fingerprint="dark">
-            <div class="container">
-                <p class="manifesto-section__quote fade-in">
-                    "Arquitetura que cria e proporciona novas formas de viver."
-                </p>
-                <p class="manifesto-section__attrib fade-in fade-in-delay-1">
-                    Alexandre Ribeiro &amp; H. Natacha Weibel
-                </p>
+        <section class="nl4-escuro" id="destaques" aria-label="Project Highlights" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.22">
+            <div class="nl4-col">
+                <ul class="nl4-in nl4-numeros">
+                    <li class="fade-in"><b>Ale &amp; Nat · 2 cabeças</b><span>Cool hunters · criação e desenvolvimento com muito conceito</span></li>
+                    <li class="fade-in fade-in-delay-1"><b>Um time · New Era</b><span>Design thinkers · arquitetura de alta performance</span></li>
+                    <li class="fade-in fade-in-delay-2"><b>+ 1.000 projetos</b><span>Desenvolvimento pleno · full service</span></li>
+                </ul>
+
+                <div class="nl4-in nl4-hl-head fade-in">
+                    <h2 class="nl4-hl-head__tit">Project Highlights</h2>
+                    <p class="nl4-hl-head__txt">Projetos contemporâneos que são arte e tecnologia integradas, soluções de materiais e funcionalidades inovadoras, <br>conceito criando espaços que promovem o bem-estar, a aprazibilidade, a beleza… em novas formas de viver</p>
+                </div>
+
+                <div class="nl4-hl" role="list">
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=horizon-joa" data-cursor="Ver projeto" aria-label="Horizon Joá"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/horizon-joa-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">01</span><span class="nl4-card__tit"><small>Rua Iposeira · Joá</small><b>Horizon Joá</b><small>Condomínio exclusivo · seis residências</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=reserva-pedra-bonita" data-cursor="Ver projeto" aria-label="Casas Reserva Pedra Bonita"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/pedra-bonita-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">02</span><span class="nl4-card__tit"><small>São Conrado · Joá</small><b>Casas Reserva Pedra Bonita</b><small>Duas design master houses</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=life-house-itanhanga" data-cursor="Ver projeto" aria-label="Life House Itanhangá Golf"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/life-house-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">03</span><span class="nl4-card__tit"><small>Itanhangá · Barra da Tijuca</small><b>Life House Itanhangá Golf</b><small>Condomínio · slow living · 52 casas DSGN</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <div class="nl4-card nl4-card--dir nl4-card--sem-foto fade-in" role="listitem"><span class="nl4-card__num">04</span><span class="nl4-card__tit"><small>Jardim Botânico · Rio</small><b>Lagoa 391</b><small>Edifício apart studios</small></span></div>
+                <div class="nl4-card nl4-card--sem-foto fade-in" role="listitem"><span class="nl4-card__num">05</span><span class="nl4-card__tit"><small>Jardim Itanhangá · Barra da Tijuca</small><b>Che Yap.yra</b><small>Condomínio exclusivo · dez residências</small></span></div>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=cobertura-costa-del-sol" data-cursor="Ver projeto" aria-label="Cobertura Costa del Sol"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/costa-del-sol-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">06</span><span class="nl4-card__tit"><small>Av. Lúcio Costa · Praia da Barra</small><b>Cobertura Costa del Sol</b><small>Renew da cobertura</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=retrofit-chopin" data-cursor="Ver projeto" aria-label="Edifício Chopin"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/chopin-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">07</span><span class="nl4-card__tit"><small>Av. Atlântica · Copacabana</small><b>Edifício Chopin</b><small>Retrofit do edifício</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=casa-zayed" data-cursor="Ver projeto" aria-label="Casa Zayed"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/zayed-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">08</span><span class="nl4-card__tit"><small>Villagio Felicitá · Barra da Tijuca</small><b>Casa Zayed</b><small>Casa contemporânea</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=forest-life" data-cursor="Ver projeto" aria-label="Forest Life"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/forest-life-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">09</span><span class="nl4-card__tit"><small>Estrada Canoas · Gávea Pequena</small><b>Forest Life</b><small>Hotel &amp; residence villa</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=retrofit-nova-joatinga" data-cursor="Ver projeto" aria-label="Nova Joatinga"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/nova-joatinga-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">10</span><span class="nl4-card__tit"><small>Praia da Joatinga · Rio</small><b>Nova Joatinga</b><small>Retrofit do residencial da praia</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=casa-capuri" data-cursor="Ver projeto" aria-label="Casa Capuri"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/capuri-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">11</span><span class="nl4-card__tit"><small>Alto de São Conrado</small><b>Casa Capuri</b><small>Casa contemporânea</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=riserva-uno" data-cursor="Ver projeto" aria-label="Riserva Uno"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/riserva-uno-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">12</span><span class="nl4-card__tit"><small>Barra da Tijuca</small><b>Riserva Uno</b><small>Interiores apartamentos</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=hotel-nacional" data-cursor="Ver projeto" aria-label="Hotel Nacional Rio"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/hotel-nacional-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">13</span><span class="nl4-card__tit"><small>Praia de São Conrado</small><b>Hotel Nacional Rio</b><small>Art gallery · café · lounge · kids</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=retrofit-epitacio-pessoa" data-cursor="Ver projeto" aria-label="Epitácio 800"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/epitacio-800-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">14</span><span class="nl4-card__tit"><small>Ipanema · Lagoa</small><b>Epitácio 800</b><small>Retrofit do edifício</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=barao-da-torre" data-cursor="Ver projeto" aria-label="BT.100 Ipanema"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/barao-da-torre-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">15</span><span class="nl4-card__tit"><small>Rua Barão da Torre</small><b>BT.100 Ipanema</b><small>Renew da cobertura</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <div class="nl4-card nl4-card--dir nl4-card--sem-foto fade-in" role="listitem"><span class="nl4-card__num">16</span><span class="nl4-card__tit"><small>Espaço Itanhangá</small><b>Itanhangá Open Mall</b><small>Retrofit do shopping</small></span></div>
+                <div class="nl4-card nl4-card--sem-foto fade-in" role="listitem"><span class="nl4-card__num">17</span><span class="nl4-card__tit"><small>Estrada do Joá</small><b>Joá 3010</b><small>2 × Life House concept</small></span></div>
+                <div class="nl4-card nl4-card--dir nl4-card--sem-foto fade-in" role="listitem"><span class="nl4-card__num">18</span><span class="nl4-card__tit"><small>Ilha de Itaparica · Bahia</small><b>Terras Raras</b><small>Masterplan living complex</small></span></div>
+                <a class="nl4-card fade-in" role="listitem" data-project href="project.html?id=casa-quebra-mar" data-cursor="Ver projeto" aria-label="Casa Quebra-Mar"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/quebra-mar-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">19</span><span class="nl4-card__tit"><small>Praia do Pepê · Barra</small><b>Casa Quebra-Mar</b><small>Casa contemporânea</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" data-project href="project.html?id=retrofit-nascimento-silva" data-cursor="Ver projeto" aria-label="Triplex Nascimento Silva"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/nascimento-silva-543-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">20</span><span class="nl4-card__tit"><small>Ipanema</small><b>Triplex Nascimento Silva</b><small>Renew da cobertura</small></span><span class="nl4-card__ver">ver projeto<i aria-hidden="true"></i></span></a>
+                </div>
             </div>
         </section>
 
         <!-- ============================================
-             SECTION 7 — CTA FINAL
+             OUR PRACTICE — diagrama: do conceito autoral à entrega completa
              ============================================ -->
-        <section class="cta-section">
-            <div class="cta-section__inner">
-                <h2 class="t-h1 cta-section__heading fade-in">Pronto para um projeto NEO.LIVING ?</h2>
-                <p class="cta-section__sub fade-in fade-in-delay-1">
-                    Conte com nosso time, da concepção à entrega. Um único atelier, soluções integradas e exclusivas.
-                </p>
-                <div class="fade-in fade-in-delay-2">
-                    <a href="contact.html" class="btn btn-primary">
-                        <span>Iniciar conversa</span>
-                        <span class="arrow" aria-hidden="true">→</span>
+        <section class="nl4-pratica" aria-labelledby="nl4-pratica-tit">
+            <div class="nl4-col">
+                <div class="nl4-in">
+                    <div class="nl4-pratica__head fade-in">
+                        <p class="nl4-pratica__eyebrow">_ What we provide</p>
+                        <h2 class="nl4-pratica__tit" id="nl4-pratica-tit">Our Practice</h2>
+                        <p class="nl4-pratica__sub">do conceito autoral à entrega completa.</p>
+                    </div>
+                    <ol class="nl4-pratica__lista">
+                        <li class="nl4-pr nl4-pr--dir fade-in"><span class="nl4-pr__traco" aria-hidden="true"></span><a class="nl4-pr__bloco" href="work-profile.html"><span class="nl4-pr__num">01</span><small>arquitetura</small><b>Contemporânea</b><small>residencial e corporativo premium · design autoral</small><span class="nl4-pr__mais">saiba mais<i aria-hidden="true"></i></span></a></li>
+                        <li class="nl4-pr fade-in"><a class="nl4-pr__bloco" href="head-designers.html"><span class="nl4-pr__num">02</span><small>arquitetura assinada</small><b>Head Designers</b><small>alexandre ribeiro &amp; h. natacha weibel · +1000 projetos</small><span class="nl4-pr__mais">saiba mais<i aria-hidden="true"></i></span></a><span class="nl4-pr__traco" aria-hidden="true"></span></li>
+                        <li class="nl4-pr nl4-pr--dir fade-in"><span class="nl4-pr__traco" aria-hidden="true"></span><a class="nl4-pr__bloco" href="incorporacoes.html"><span class="nl4-pr__num">03</span><small>empreendimentos de alto padrão</small><b>Incorporações</b><small>para investir, viver e inovar</small><span class="nl4-pr__mais">saiba mais<i aria-hidden="true"></i></span></a></li>
+                        <li class="nl4-pr fade-in"><a class="nl4-pr__bloco" href="execucao-full.html"><span class="nl4-pr__num">04</span><small>do conceito à entrega</small><b>Execução Full</b><small>um sistema integrado sob um único núcleo</small><span class="nl4-pr__mais">saiba mais<i aria-hidden="true"></i></span></a><span class="nl4-pr__traco" aria-hidden="true"></span></li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CONTATO — sem o dourado: trama sobre o degradê amarelo → azul,
+             uma lente de vidro e a cápsula de ponta a ponta como botão
+             ============================================ -->
+        <section class="nl4-cta" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.22">
+            <div class="nl4-col">
+                <div class="nl4-cta__lente fade-in">
+                    <span class="nl4-gota nl4-cta__gota" aria-hidden="true"></span>
+                    <h2 class="nl4-cta__tit">Pronto para um projeto<br>Neo.Living?</h2>
+                    <a class="nl4-capsula" href="contact.html">
+                        <span>Converse com nosso time</span>
+                        <i class="nl4-seta" aria-hidden="true"></i>
+                        <span>Bem-vindo ao universo de soluções integradas Neo.Living</span>
                     </a>
                 </div>
             </div>
@@ -388,9 +193,9 @@
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="js/partials.js?v=20260929b"></script>
+    <script src="js/partials.js?v=20261219a"></script>
     <script src="js/projects.js"></script>
-    <script src="js/app.js?v=20261105a"></script>
+    <script src="js/app.js?v=20261219a"></script>
     <script src="js/medicao.js?v=20261215a"></script>
 </body>
 </html>

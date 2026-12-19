@@ -50,11 +50,12 @@
 
             <nav class="site-nav" aria-label="Navegação principal">
                 <ul class="site-nav__list">
-                    <li><a href="work-profile.html" class="site-nav__link">Work Profile</a></li>
-                    <li><a href="incorporacoes.html" class="site-nav__link">Incorporações</a></li>
-                    <li><a href="head-designers.html" class="site-nav__link">Head Designers</a></li>
-                    <li><a href="execucao-full.html" class="site-nav__link">Execução Full</a></li>
-                    <li><a href="contact.html" class="site-nav__link">Contact</a></li>
+                    <li><a href="index.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Welcome to</span><span class="site-nav__l2">Neo.Living</span></a></li>
+                    <li><a href="work-profile.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Projetos</span><span class="site-nav__l2">Work Profile</span></a></li>
+                    <li><a href="incorporacoes.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Incorporações</span><span class="site-nav__l2">Agência RAHRA</span></a></li>
+                    <li><a href="head-designers.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Head Designers</span><span class="site-nav__l2">Ale &amp; Nat</span></a></li>
+                    <li><a href="execucao-full.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Execução Full</span><span class="site-nav__l2">Turn Key</span></a></li>
+                    <li><a href="contact.html" class="site-nav__link site-nav__link--2l"><span class="site-nav__l1">Contact</span><span class="site-nav__l2">Studio</span></a></li>
                 </ul>
 
                 <button class="nav-toggle" aria-label="Abrir menu" type="button">
@@ -68,12 +69,12 @@
 
     <div class="mobile-drawer" aria-hidden="true">
         <ul class="mobile-drawer__list">
-            <li><a href="index.html" class="mobile-drawer__link">Home</a></li>
-            <li><a href="work-profile.html" class="mobile-drawer__link">Work Profile</a></li>
-            <li><a href="incorporacoes.html" class="mobile-drawer__link">Incorporações</a></li>
-            <li><a href="head-designers.html" class="mobile-drawer__link">Head Designers</a></li>
-            <li><a href="execucao-full.html" class="mobile-drawer__link">Execução Full</a></li>
-            <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+            <li><a href="index.html" class="mobile-drawer__link mobile-drawer__link--2l">Welcome to<small>Neo.Living</small></a></li>
+            <li><a href="work-profile.html" class="mobile-drawer__link mobile-drawer__link--2l">Projetos<small>Work Profile</small></a></li>
+            <li><a href="incorporacoes.html" class="mobile-drawer__link mobile-drawer__link--2l">Incorporações<small>Agência RAHRA</small></a></li>
+            <li><a href="head-designers.html" class="mobile-drawer__link mobile-drawer__link--2l">Head Designers<small>Ale &amp; Nat</small></a></li>
+            <li><a href="execucao-full.html" class="mobile-drawer__link mobile-drawer__link--2l">Execução Full<small>Turn Key</small></a></li>
+            <li><a href="contact.html" class="mobile-drawer__link mobile-drawer__link--2l">Contact<small>Studio</small></a></li>
         </ul>
         <div class="mobile-drawer__footer">
             <p><a href="https://wa.me/${WA_NUMBER}" data-wa target="_blank" rel="noopener">WhatsApp +55 21 97630.9999</a></p>
@@ -87,18 +88,19 @@
         <div class="site-footer__inner">
             <div class="site-footer__grid">
                 <div>
-                    <img class="site-footer__logo" src="assets/logos/lockup-positivo.svg" alt="Neo Living" width="160" height="35">
+                    <img class="site-footer__logo" src="assets/logos/lockup-mono-branco.svg" alt="Neo Living" width="160" height="35">
                     <p class="site-footer__tagline">Arquitetura Contemporânea — Design &amp; Lifestyle.</p>
                 </div>
 
                 <div>
                     <p class="site-footer__col-title">_ Navegação</p>
                     <ul class="site-footer__list">
-                        <li><a href="work-profile.html">Work Profile</a></li>
-                        <li><a href="incorporacoes.html">Incorporações</a></li>
-                        <li><a href="head-designers.html">Head Designers</a></li>
-                        <li><a href="execucao-full.html">Execução Full</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="index.html">Welcome to Neo.Living</a></li>
+                        <li><a href="work-profile.html">Projetos · Work Profile</a></li>
+                        <li><a href="incorporacoes.html">Incorporações · Agência RAHRA</a></li>
+                        <li><a href="head-designers.html">Head Designers · Ale &amp; Nat</a></li>
+                        <li><a href="execucao-full.html">Execução Full · Turn Key</a></li>
+                        <li><a href="contact.html">Contact · Studio</a></li>
                     </ul>
                 </div>
 

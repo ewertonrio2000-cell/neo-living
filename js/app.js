@@ -492,10 +492,13 @@
                 // centro), reflexo deslizante, vinheta com sombra nas bordas.
                 // O alpha das ristas fica baixo (0.20) e a força da vinheta vem
                 // da opacity 0.55 do canvas no CSS.
-                const isVeil = host.classList.contains('hero--editorial');
-                const P_RING = 1.90;                    // linhas bem juntas e UNIFORMES (~3.3px em todo o campo)
-                const P_LW = 0.024;                     // espessura fio de cabelo
-                const P_ALPHA = isVeil ? 0.20 : 0.42;   // seções escuras um pouco mais presentes
+                const isVeil = host.classList.contains('hero--editorial') || host.dataset.fingerprint === 'veil';
+                // escala da trama por seção (19/12): data-fp-ring (menor = linhas mais espaçadas),
+                // data-fp-lw (espessura relativa) e data-fp-alpha
+                const num = (v, d) => { const n = parseFloat(v); return isFinite(n) ? n : d; };
+                const P_RING = num(host.dataset.fpRing, 1.90);                   // padrão: ~3.3px entre linhas
+                const P_LW = num(host.dataset.fpLw, 0.024);                      // espessura fio de cabelo
+                const P_ALPHA = num(host.dataset.fpAlpha, isVeil ? 0.20 : 0.42); // seções escuras um pouco mais presentes
 
                 let DPR = 1;
                 function resize() {
@@ -832,7 +835,7 @@
 
         // intercepta os projetos da gaveta E os destaques (delegação)
         document.addEventListener('click', (e) => {
-            const a = e.target.closest && e.target.closest('.cat-item, .f-card, .h-panel[data-project], .hc[data-project]');
+            const a = e.target.closest && e.target.closest('.cat-item, .f-card, .h-panel[data-project], .hc[data-project], .nl4-card[data-project]');
             if (!a) return;
             const m = (a.getAttribute('href') || '').match(/id=([\w-]+)/);
             if (!m) return;
@@ -980,7 +983,8 @@
         links.forEach(link => {
             const href = link.getAttribute('href');
             if (!href) return;
-            const isMatch = (href === '/' && (path === '/' || path.endsWith('/index.html')))
+            const naHome = path === '/' || path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('/index');
+            const isMatch = ((href === '/' || href === 'index.html') && naHome)
                 || (href !== '/' && path.includes(href.replace('.html', '')));
             if (isMatch) link.classList.add('is-active');
         });
@@ -1209,7 +1213,7 @@
 
     // Highlights no toque: sem cursor, acende o card mais perto do centro da tela
     function initHighlightsLuz() {
-        const cards = Array.from(document.querySelectorAll('.destaques .hc'));
+        const cards = Array.from(document.querySelectorAll('.destaques .hc, .nl4-card'));
         if (!cards.length || !window.matchMedia || !window.matchMedia('(hover: none)').matches) return;
         let raf = 0;
         function pick() {
