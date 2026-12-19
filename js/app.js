@@ -502,7 +502,7 @@
 
                 let DPR = 1;
                 function resize() {
-                    const r = host.getBoundingClientRect();
+                    const r = canvas.getBoundingClientRect();
                     DPR = Math.min(window.devicePixelRatio || 1, DPR_CAP);
                     // GPUs de celular podem limitar buffers a 4096px — em seções
                     // muito altas (ex.: dark-band no mobile) reduz o DPR p/ caber
@@ -518,7 +518,7 @@
                 // cursor: alvo (mtx/mty) + posição suavizada (mx/my), em px CSS
                 let mtx = 0, mty = 0, mx = 0, my = 0, mact = false;
                 host.addEventListener('mousemove', (e) => {
-                    const r = host.getBoundingClientRect();
+                    const r = canvas.getBoundingClientRect();
                     mtx = e.clientX - r.left; mty = e.clientY - r.top; mact = true;
                 }, { passive: true });
                 host.addEventListener('mouseleave', () => { mact = false; });
@@ -527,7 +527,7 @@
                 // igual ao cursor no desktop
                 function onTouch(e) {
                     if (!e.touches || !e.touches[0]) return;
-                    const r = host.getBoundingClientRect();
+                    const r = canvas.getBoundingClientRect();
                     mtx = e.touches[0].clientX - r.left;
                     mty = e.touches[0].clientY - r.top;
                     mact = true;
