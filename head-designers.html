@@ -31,78 +31,167 @@
     <link rel="stylesheet" href="css/components.css?v=20261105a">
     <link rel="stylesheet" href="css/pages.css?v=20261219a">
     <link rel="stylesheet" href="css/paleta.css?v=20261219a">
-    <link rel="stylesheet" href="css/v4.css?v=20261219b">
+    <link rel="stylesheet" href="css/v4.css?v=20261224b">
 </head>
 <body>
     <div data-include="header"></div>
 
-    <main>
-        <!-- HERO -->
-        <section class="hero-inner hero-inner--foto section--dark">
-            <div class="hero-inner__media" data-parallax="0.2">
-                <!-- capa: os curadores Nat Weibel e Alexandre Ribeiro na Retrospectiva Niemeyer,
-                     com aproximação lenta em CSS (Ken Burns) -->
-                <img class="hero-inner__foto" src="assets/images/head-designers/capa-curadores.jpg" alt="H. Natacha Weibel e Alexandre Ribeiro, curadores da Retrospectiva Niemeyer" decoding="async" fetchpriority="high">
-            </div>
-            <div class="hero-inner__overlay"></div>
-            <div class="hero-inner__content">
-                <p class="t-eyebrow hero-inner__eyebrow fade-in">_ Arquitetos</p>
-                <h1 class="t-h1 t-prata hero-inner__title fade-in fade-in-delay-1">
-                    Alexandre Ribeiro<br>&amp; H. Natacha<br>Weibel.
-                </h1>
-                <p class="hero-inner__sub t-serif fade-in fade-in-delay-2">
-                    A dupla por trás de mais de mil projetos assinados.
-                </p>
+    <main class="hd5">
+        <!-- ABERTURA — ALE & NAT (24/12/2026: conteúdo do Concept Heads da RAHRA, diagramação Neo.Living em preto) -->
+        <section class="hd5-abre" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.18">
+            <div class="nl4-col nl4-in">
+                <p class="hd5-eyebrow fade-in">_ Head Designers <span>· Os fundadores</span></p>
+                <h1 class="hd5-abre__tit fade-in fade-in-delay-1">Ale <span>&amp;</span> Nat</h1>
+
+                <div class="hd5-abre__grade">
+                    <div class="hd5-abre__lado fade-in">
+                        <p class="hd5-abre__papeis">Design Thinkers.<br>Cool Hunters.<br>Business Creators.</p>
+                        <i class="hd5-traco" aria-hidden="true"></i>
+                        <p class="hd5-mini">Creative Direction · Brand Management</p>
+                    </div>
+
+                    <figure class="hd5-abre__foto fade-in fade-in-delay-1">
+                        <!-- foto provisória (a mesma da RAHRA); o Alexandre vai mandar as fotos novas dos dois, de preto -->
+                        <img src="assets/images/head-designers/ale-nat-pb.webp" alt="Alexandre Ribeiro e H. Natacha Weibel" width="900" height="860" decoding="async" fetchpriority="high">
+                        <span class="nl4-gota hd5-abre__gota" aria-hidden="true"></span>
+                    </figure>
+
+                    <div class="hd5-abre__lado hd5-abre__lado--dir fade-in fade-in-delay-2">
+                        <p class="hd5-nota">From Creative Intelligence to Business Intelligence.</p>
+                        <ul class="hd5-passos">
+                            <li>Anticipating trends.</li>
+                            <li>Identifying opportunities.</li>
+                            <li>Creating exceptional businesses.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- TABELA DE REGISTROS — TOPO -->
-        <section class="designers-table">
-            <div class="designers-table__inner">
-                <div class="designers-table__head fade-in">
-                    <div>
-                        <p class="t-eyebrow" style="margin-bottom: 8px;">_ Founders &amp; Registros</p>
-                        <h2 class="t-h2">Os Sócios.</h2>
-                    </div>
-                </div>
+        <!-- FAIXA -->
+        <section class="hd5-faixa">
+            <div class="nl4-col nl4-in">
+                <p class="hd5-faixa__txt nl4-linha fade-in">We envision what&rsquo;s next.</p>
+            </div>
+        </section>
 
-                <div class="designers-table__grid">
-                    <article class="designer-row fade-in fade-in-delay-1">
-                        <p class="designer-row__role">_ Team Principal</p>
-                        <h3 class="designer-row__name">Alexandre Ribeiro</h3>
-                        <p class="designer-row__title">Arquiteto e Urbanista</p>
-                        <dl class="designer-row__data">
-                            <dt>Registro</dt>
-                            <dd>A.99.099-0 CAU.RJ</dd>
-                            <dt>E-mail</dt>
-                            <dd><a href="mailto:ale@neoliving.com.br">ale@neoliving.com.br</a></dd>
-                            <dt>Instagram</dt>
-                            <dd><a href="https://instagram.com/ale.kult" target="_blank" rel="noopener">@ale.kult</a></dd>
-                        </dl>
-                    </article>
-
-                    <article class="designer-row fade-in fade-in-delay-2">
-                        <p class="designer-row__role">_ Team Lead</p>
-                        <h3 class="designer-row__name">H. Natacha Weibel</h3>
-                        <p class="designer-row__title">Arquiteta e Urbanista</p>
-                        <dl class="designer-row__data">
-                            <dt>Registro</dt>
-                            <dd>A.33.067-1 CAU.RJ</dd>
-                            <dt>E-mail</dt>
-                            <dd><a href="mailto:nat@neoliving.com.br">nat@neoliving.com.br</a></dd>
-                            <dt>Instagram</dt>
-                            <dd><a href="https://instagram.com/nat.weibel" target="_blank" rel="noopener">@nat.weibel</a></dd>
-                        </dl>
-                    </article>
+        <!-- 01 PERFIL + REGISTROS -->
+        <section class="hd5-bloco">
+            <div class="nl4-col nl4-in hd5-perfil">
+                <div class="fade-in">
+                    <p class="hd5-num"><b>01</b> Perfil</p>
+                    <h2 class="hd5-nomes">Alexandre Ribeiro<br><span>&amp; H. Natacha Weibel</span></h2>
+                    <ol class="hd5-lista">
+                        <li><b>01</b> Design Thinkers</li>
+                        <li><b>02</b> Cool Hunters</li>
+                        <li><b>03</b> Business Creators</li>
+                    </ol>
                 </div>
+                <div class="hd5-perfil__txt fade-in fade-in-delay-1">
+                    <p>Design Thinkers por essência e Cool Hunters por vocação, Alexandre Ribeiro e Natacha Weibel possuem ampla vivência internacional e uma trajetória dedicada à criação e ao desenvolvimento de projetos exclusivos de arquitetura, design e lifestyle.</p>
+                    <p>Com um olhar estratégico, autoral e cosmopolita, construíram um repertório singular, pautado pela capacidade de antecipar tendências, interpretar transformações culturais e comportamentais e traduzir novos movimentos da sociedade em conceitos, experiências e oportunidades de negócio.</p>
+                    <p>Sua expertise está em identificar o que está por vir, reconhecer potenciais ainda não explorados e transformar visões inovadoras em negócios diferenciados, relevantes e economicamente consistentes.</p>
+                </div>
+            </div>
+
+            <div class="nl4-col nl4-in hd5-registros">
+                <article class="hd5-reg fade-in">
+                    <p class="hd5-mini">_ Team Principal</p>
+                    <h3>Alexandre Ribeiro</h3>
+                    <p class="hd5-reg__cargo">Arquiteto e Urbanista</p>
+                    <dl>
+                        <dt>Registro</dt><dd>A.99.099-0 CAU.RJ</dd>
+                        <dt>E-mail</dt><dd><a href="mailto:ale@neoliving.com.br">ale@neoliving.com.br</a></dd>
+                        <dt>Instagram</dt><dd><a href="https://instagram.com/ale.kult" target="_blank" rel="noopener">@ale.kult</a></dd>
+                    </dl>
+                </article>
+                <article class="hd5-reg fade-in fade-in-delay-1">
+                    <p class="hd5-mini">_ Team Lead</p>
+                    <h3>H. Natacha Weibel</h3>
+                    <p class="hd5-reg__cargo">Arquiteta e Urbanista</p>
+                    <dl>
+                        <dt>Registro</dt><dd>A.33.067-1 CAU.RJ</dd>
+                        <dt>E-mail</dt><dd><a href="mailto:nat@neoliving.com.br">nat@neoliving.com.br</a></dd>
+                        <dt>Instagram</dt><dd><a href="https://instagram.com/nat.weibel" target="_blank" rel="noopener">@nat.weibel</a></dd>
+                    </dl>
+                </article>
+            </div>
+        </section>
+
+        <!-- 02 COOL HUNTERS POR VOCAÇÃO -->
+        <section class="hd5-bloco hd5-bloco--trama" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.16">
+            <div class="nl4-col nl4-in">
+                <div class="hd5-cab fade-in">
+                    <p class="hd5-num"><b>02</b> Cool Hunters por vocação</p>
+                    <p class="hd5-mini">Olhar autoral · cosmopolita</p>
+                </div>
+                <ol class="hd5-hunters">
+                    <li class="fade-in"><b>01</b><strong>Antecipar</strong><span>tendências</span></li>
+                    <li class="fade-in fade-in-delay-1"><b>02</b><strong>Interpretar</strong><span>transformações culturais e comportamentais</span></li>
+                    <li class="fade-in fade-in-delay-2"><b>03</b><strong>Traduzir</strong><span>novos movimentos da sociedade</span></li>
+                    <li class="fade-in"><b>04</b><strong>Reconhecer</strong><span>potenciais ainda não explorados</span></li>
+                    <li class="fade-in fade-in-delay-1"><b>05</b><strong>Transformar</strong><span>visões inovadoras em negócios</span></li>
+                    <li class="fade-in fade-in-delay-2"><b>06</b><strong>Conectar</strong><span>marcas, lugares, pessoas e estilos de vida</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 03 KNOW-HOW -->
+        <section class="hd5-bloco">
+            <div class="nl4-col nl4-in">
+                <div class="hd5-cab fade-in">
+                    <p class="hd5-num"><b>03</b> Know-how multidisciplinar</p>
+                    <p class="hd5-mini">Neo.Living · Arquitetura Contemporânea</p>
+                </div>
+                <div class="hd5-de-para fade-in">
+                    <p>Creative Intelligence</p>
+                    <i class="nl4-seta" aria-hidden="true"></i>
+                    <p>Business Intelligence</p>
+                </div>
+                <div class="hd5-colunas fade-in fade-in-delay-1">
+                    <p>Ao longo dessa trajetória, Ale e Nat desenvolveram um know-how multidisciplinar que integra arquitetura contemporânea, inteligência de mercado, design estratégico, desenvolvimento conceitual e gestão integral de projetos. São mais de mil projetos realizados, consolidando uma plataforma de conhecimento que conecta visão criativa, capacidade de execução e excelência em resultados.</p>
+                    <p>Essa experiência tem sua origem na Neo.Living — Arquitetura Contemporânea, marca e escritório de arquitetura fundado por Ale e Nat, reconhecido por sua abordagem autoral e pela criação de projetos exclusivos de alta performance.</p>
+                </div>
+                <ol class="hd5-areas">
+                    <li class="fade-in"><b>01</b>Arquitetura contemporânea</li>
+                    <li class="fade-in fade-in-delay-1"><b>02</b>Inteligência de mercado</li>
+                    <li class="fade-in fade-in-delay-2"><b>03</b>Design estratégico</li>
+                    <li class="fade-in fade-in-delay-3"><b>04</b>Desenvolvimento conceitual</li>
+                    <li class="fade-in fade-in-delay-3"><b>05</b>Gestão integral de projetos</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 04 O DIFERENCIAL -->
+        <section class="hd5-bloco">
+            <div class="nl4-col nl4-in">
+                <div class="hd5-cab fade-in">
+                    <p class="hd5-num"><b>04</b> O diferencial</p>
+                </div>
+                <div class="hd5-capsulas fade-in">
+                    <span>Anticipating trends</span><i aria-hidden="true"></i>
+                    <span>Identifying opportunities</span><i aria-hidden="true"></i>
+                    <span>Creating exceptional businesses</span>
+                </div>
+                <p class="hd5-texto fade-in fade-in-delay-1">O diferencial de Ale e Nat está na capacidade de integrar pensamento criativo e visão empresarial, criando ecossistemas sofisticados de usos, experiências e consumo. Negócios que antecipam tendências, estabelecem novas referências e despertam conexões genuínas entre marcas, lugares, pessoas e estilos de vida.</p>
+            </div>
+        </section>
+
+        <!-- 05 FECHO -->
+        <section class="hd5-bloco hd5-fecho">
+            <div class="nl4-col nl4-in">
+                <p class="hd5-num fade-in"><b>05</b></p>
+                <h2 class="hd5-fecho__tit fade-in fade-in-delay-1">Mais do que desenvolver projetos,<br><span>concebem novos formatos de viver, consumir e investir.</span></h2>
+                <p class="hd5-texto fade-in fade-in-delay-2">Criam negócios com identidade, posicionamento e fundamentos consistentes, capazes de transformar desejos contemporâneos em ativos de valor e experiências de relevância duradoura.</p>
             </div>
         </section>
 
         <!-- CARROSSEL FLUTUANTE DE FOTOS -->
         <section class="designers-carousel">
             <div class="designers-carousel__head fade-in">
-                <p class="t-eyebrow" style="margin-bottom: 8px;">_ Universo Ale &amp; Nat</p>
-                <h2 class="t-h2">Cool Hunters em campo.</h2>
+                <p class="t-eyebrow" style="margin-bottom: 8px;">_ Em campo</p>
+                <h2 class="t-h2">Cool Hunters por ofício.</h2>
+                <p class="hd5-campo__txt">Viajamos para ler o que vem por aí na arquitetura, no design e no jeito de viver.</p>
             </div>
 
             <div class="designers-carousel__track-wrap">
@@ -144,71 +233,6 @@
             </div>
         </section>
 
-        <!-- INTRO EDITORIAL (compactada) -->
-        <section class="designers-intro designers-intro--tight">
-            <div class="designers-intro__inner">
-                <p class="designers-intro__text fade-in">
-                    <strong>Mais de duas décadas</strong> de arquitetura exclusiva de alto desempenho e <strong>+1000 projetos assinados</strong> — referência em <strong>Arquitetura Contemporânea e Autoral de Alto Padrão</strong>, em sistema <strong>Full-Service</strong>, do conceito à execução total.
-                </p>
-            </div>
-        </section>
-
-        <!-- 3 BLOCOS CONCEITUAIS — DINÂMICOS, TÍTULO + SUBTÍTULO + HOLOGRAMA -->
-        <section class="concept-blocks concept-blocks--dynamic">
-            <div class="concept-blocks__inner">
-
-                <article class="concept-card fade-in fade-in-delay-1">
-                    <span class="concept-card__num">01</span>
-                    <p class="concept-card__sub">Arquitetos</p>
-                    <h3 class="concept-card__title">Cool Hunters <span class="concept-card__chev" aria-hidden="true">›</span></h3>
-                    <span class="concept-card__line" aria-hidden="true"></span>
-                    <div class="concept-card__hologram" role="region" aria-label="Definição: Cool Hunters">
-                        <span class="concept-card__hologram-scan" aria-hidden="true"></span>
-                        <span class="concept-card__hologram-corner" aria-hidden="true"></span>
-                        <p class="concept-card__hologram-text">_ Cool Hunter para nós é termos uma Antena Sensível,
-Captadora de Tendências e Novos Comportamentos.
-É Identificarmos os Novos Desejos, Estilos de Vida,
-Anseios e Valores, que Pautam a Criação e Acertividade
-dos Nossos Projetos.</p>
-                    </div>
-                </article>
-
-                <article class="concept-card fade-in fade-in-delay-2">
-                    <span class="concept-card__num">02</span>
-                    <p class="concept-card__sub">Projetos &amp; Conceitos</p>
-                    <h3 class="concept-card__title">Avant-Garde <span class="concept-card__chev" aria-hidden="true">›</span></h3>
-                    <span class="concept-card__line" aria-hidden="true"></span>
-                    <div class="concept-card__hologram" role="region" aria-label="Definição: Avant-Garde">
-                        <span class="concept-card__hologram-scan" aria-hidden="true"></span>
-                        <span class="concept-card__hologram-corner" aria-hidden="true"></span>
-                        <p class="concept-card__hologram-text">_ Sempre Atentos a Entender a Contemporaneidade,
-Conectamos Sinais que Anunciam o que está por vir:
-Interpretá-los e Utilizá-los no Desenvolvimento de
-Estratégias Criativas é nossa Premissa para a
-Formulação dos Projetos.</p>
-                    </div>
-                </article>
-
-                <article class="concept-card fade-in fade-in-delay-3">
-                    <span class="concept-card__num">03</span>
-                    <p class="concept-card__sub">Soluções</p>
-                    <h3 class="concept-card__title">Visionárias <span class="concept-card__chev" aria-hidden="true">›</span></h3>
-                    <span class="concept-card__line" aria-hidden="true"></span>
-                    <div class="concept-card__hologram" role="region" aria-label="Definição: Visionárias">
-                        <span class="concept-card__hologram-scan" aria-hidden="true"></span>
-                        <span class="concept-card__hologram-corner" aria-hidden="true"></span>
-                        <p class="concept-card__hologram-text">_ Reunimos e Posicionamos os Desejos e Demandas
-do Cliente, seu Lifestyle, Marcas e Negócios, nesse
-Cenário de Oportunidades.
-Nosso objetivo é Apontar o Caminho, através da
-Criação do NOVO e suas Conectividades com a
-Vida Contemporânea.</p>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
         <!-- FOUNDERS IN -->
         <section class="founders-in-section">
             <div class="founders-in-section__inner">
@@ -228,7 +252,7 @@ Vida Contemporânea.</p>
         </section>
 
         <!-- CTA -->
-        <section class="cta-section">
+        <section class="cta-section" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.22">
             <div class="cta-section__inner">
                 <h2 class="t-h1 cta-section__heading fade-in">Vamos conversar sobre seu projeto ?</h2>
                 <p class="cta-section__sub fade-in fade-in-delay-1">
