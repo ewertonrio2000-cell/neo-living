@@ -585,7 +585,7 @@
     //     Clique abre a "gaveta" com os projetos da categoria
     // =====================================================
     function initCategoryFolders() {
-        const folders = Array.from(document.querySelectorAll('.h-panel[data-cat], .hc[data-cat]'));
+        const folders = Array.from(document.querySelectorAll('.h-panel[data-cat], .hc[data-cat], .nl4-card[data-cat]'));
         const drawer = document.querySelector('.cat-drawer');
         const grid = drawer && drawer.querySelector('.cat-drawer__grid');
         if (!folders.length || !drawer || !grid || !window.NEO_PROJECTS) return;
@@ -600,7 +600,7 @@
         // Contadores nos painéis ("12 projetos") — no lugar da localização
         folders.forEach((f) => {
             const n = (byCat[f.dataset.cat] || []).length;
-            const el = f.querySelector('.h-panel__loc, .hc__n');
+            const el = f.querySelector('.h-panel__loc, .hc__n, .nl4-card__n');
             if (el) el.textContent = n + (n === 1 ? ' projeto' : ' projetos');
         });
 
@@ -636,7 +636,7 @@
                 }).join('');
 
                 // cards horizontais (Work Profile): a gaveta abre logo abaixo do card clicado
-                if (f.classList.contains('hc') && f.nextElementSibling !== drawer) f.after(drawer);
+                if (!f.classList.contains('h-panel') && f.nextElementSibling !== drawer) f.after(drawer);
 
                 drawer.hidden = false;
                 // reinicia a animação de abertura da gaveta
@@ -644,7 +644,9 @@
                 void drawer.offsetWidth;
                 drawer.classList.add('is-open');
                 // leva o visitante até a gaveta (logo abaixo do tabuleiro)
-                const off = f.classList.contains('hc') ? -Math.min(260, f.offsetHeight * 0.45) : -90;
+                // (nas faixas finas, a faixa clicada fica inteira à vista, abaixo do menu)
+                const off = f.classList.contains('nl4-card') ? -(f.offsetHeight + 96)
+                    : f.classList.contains('hc') ? -Math.min(260, f.offsetHeight * 0.45) : -90;
                 if (lenis && lenis.scrollTo) lenis.scrollTo(drawer, { offset: off, duration: 1.1 });
                 else drawer.scrollIntoView({ behavior: 'smooth', block: 'start' });
             });

@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="css/components.css?v=20261105a">
     <link rel="stylesheet" href="css/pages.css?v=20261219a">
     <link rel="stylesheet" href="css/paleta.css?v=20261219a">
-    <link rel="stylesheet" href="css/v4.css?v=20261224b">
+    <link rel="stylesheet" href="css/v4.css?v=20261230a">
 </head>
 <body>
     <div data-include="header"></div>
@@ -93,74 +93,27 @@
         </section>
 
         <!-- ============================================
-             PROJETOS POR CATEGORIA — cards horizontais NEO.LIVING, um embaixo
-             do outro (mesmo padrão do Highlights da página inicial). O clique
-             abre a gaveta com os projetos da categoria logo abaixo do card.
+             PROJETOS POR CATEGORIA — mesmas faixas finas dos projetos da
+             página inicial (30/12). O clique abre a gaveta com os projetos
+             da categoria logo abaixo da faixa.
              ============================================ -->
-        <section class="destaques destaques--categorias section--dark" id="categorias" aria-label="Projetos por categoria" data-fingerprint="dark">
-            <div class="destaques__head">
-                <p class="t-eyebrow">_ Portfólio</p>
-                <h2 class="t-h2 t-frame t-prata t-secao">Projetos por categoria</h2>
-            </div>
-            <div class="hl" role="list">
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="casas" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Casas contemporâneas" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/casas.svg" alt="Casas contemporâneas" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">01</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">arquitetura</span><span class="hc__p">Casas</span><span class="hc__c">contemporâneas</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Casas contemporâneas</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="hotel" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Hotel design" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/hotel.svg" alt="Hotel design" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">02</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">hospitalidade</span><span class="hc__p">Hotel</span><span class="hc__c">design</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Hotel design</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="interior" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Interior design" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/interior.svg" alt="Interior design" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">03</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">atmosfera · materialidade</span><span class="hc__p">Interior</span><span class="hc__c">design</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Interior design</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="offices" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Design offices" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/offices.svg" alt="Design offices" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">04</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">design</span><span class="hc__p">Offices</span><span class="hc__c">espaços corporativos</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Design offices</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="retrofits" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Retrofits" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/retrofits.svg" alt="Retrofits" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">05</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">releitura contemporânea</span><span class="hc__p">Retrofits</span><span class="hc__c">residencial e comercial</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Retrofits</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="comercial" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Arquitetura comercial" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/comercial.svg" alt="Arquitetura comercial" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">06</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">arquitetura</span><span class="hc__p">Comercial</span><span class="hc__c">lojas · clubs · lounges</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Arquitetura comercial</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
-                <a class="hc fade-in" role="listitem" href="#categorias" data-cat="geral" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Geral" style="--fx:50%;--fy:50%">
-                    <img class="hc__foto" src="assets/images/categorias/geral.svg" alt="Geral" loading="lazy" decoding="async">
-                    <span class="hc__pel" aria-hidden="true"></span>
-                    <span class="hc__topo"><span class="hc__idx">07</span><span class="hc__cat hc__n">projetos</span></span>
-                    <span class="hc__tit"><span class="hc__c">portfólio</span><span class="hc__p">Geral</span><span class="hc__c">estudos · peças · sketchbook</span></span>
-                    <span class="hc__cunha" aria-hidden="true"><span class="hc__fio"></span><span class="hc__lip"></span><span class="hc__placa"></span></span>
-                    <span class="hc__rod"><span class="hc__info"><b>Geral</b><small>portfólio neo.living</small></span><span class="hc__ver"><b>ver projetos</b><i aria-hidden="true"></i></span></span>
-                </a>
+        <section class="destaques destaques--categorias section--dark" id="categorias" aria-label="Projetos por categoria" data-fingerprint="dark" data-fp-ring="0.62" data-fp-lw="0.16" data-fp-alpha="0.22">
+            <div class="nl4-col">
+                <div class="nl4-in destaques__head">
+                    <p class="t-eyebrow">_ Portfólio</p>
+                    <h2 class="t-h2 t-frame t-prata t-secao">Projetos por categoria</h2>
+                </div>
+                <div class="nl4-hl" role="list">
+                <a class="nl4-card fade-in" role="listitem" href="#categorias" data-cat="casas" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Casas contemporâneas"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/capuri-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">01</span><span class="nl4-card__tit"><small>Arquitetura residencial</small><b>Casas contemporâneas</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" href="#categorias" data-cat="hotel" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Hotel design"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/forest-life-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">02</span><span class="nl4-card__tit"><small>Hospitalidade</small><b>Hotel design</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" href="#categorias" data-cat="interior" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Interior design"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/riserva-uno-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">03</span><span class="nl4-card__tit"><small>Atmosfera · materialidade</small><b>Interior design</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" href="#categorias" data-cat="offices" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Design offices"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/offices/rai-1.jpg" alt="" style="object-position:50% 72%" loading="lazy" decoding="async"></span><span class="nl4-card__num">04</span><span class="nl4-card__tit"><small>Espaços corporativos</small><b>Design offices</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" href="#categorias" data-cat="retrofits" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Retrofits"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/destaques/nova-joatinga-1920.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">05</span><span class="nl4-card__tit"><small>Releitura contemporânea · residencial e comercial</small><b>Retrofits</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card nl4-card--dir fade-in" role="listitem" href="#categorias" data-cat="comercial" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Arquitetura comercial"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/comercial/loja-royal-1.jpg" alt="" style="object-position:50% 72%" loading="lazy" decoding="async"></span><span class="nl4-card__num">06</span><span class="nl4-card__tit"><small>Lojas · clubs · lounges</small><b>Arquitetura comercial</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
+                <a class="nl4-card fade-in" role="listitem" href="#categorias" data-cat="geral" data-cursor="Abrir categoria" aria-expanded="false" aria-label="Geral"><span class="nl4-card__foto" aria-hidden="true"><img src="assets/images/geral/edmundo-1.jpg" alt="" loading="lazy" decoding="async"></span><span class="nl4-card__num">07</span><span class="nl4-card__tit"><small>Estudos · peças · sketchbook</small><b>Geral</b><small class="nl4-card__n">projetos</small></span><span class="nl4-card__ver">ver projetos<i aria-hidden="true"></i></span></a>
                 <div class="cat-drawer" hidden>
                     <div class="cat-drawer__grid"></div>
+                </div>
                 </div>
             </div>
         </section>
@@ -325,7 +278,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="js/partials.js?v=20261219a"></script>
     <script src="js/projects.js"></script>
-    <script src="js/app.js?v=20261219b"></script>
+    <script src="js/app.js?v=20261230a"></script>
     <script src="js/medicao.js?v=20261215a"></script>
 </body>
 </html>

@@ -297,10 +297,17 @@
 .nl4-hero__gota {
     position: absolute;
     z-index: 4;
-    left: 36%;
+    /* 30/12: maior e no meio do vão entre LIFESTYLE e NEO.LIVING
+       (os dois títulos têm larguras diferentes, por isso 49% e não 50%) */
+    left: 49%;
     top: 0;
-    width: clamp(120px, 13vw, 250px);
-    transform: translateY(-56%);
+    width: clamp(140px, 15.6vw, 300px);
+    transform: translate(-50%, -55%);
+}
+/* vidro um pouco mais opaco nas duas gotas da página inicial */
+.nl4-hero__gota,
+.nl4-cta__gota {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0.28) 60%, rgba(255, 255, 255, 0.20) 100%);
 }
 
 @media (max-width: 768px) {
@@ -316,7 +323,10 @@
     .nl4-hero__marca h1 { font-size: clamp(2.2rem, 13vw, 3.6rem); }
     .nl4-hero__marca p { font-size: 0.6875rem; letter-spacing: 0.05em; }
     .nl4-hero__marca p br { display: none; }
-    .nl4-hero__gota { left: auto; right: 7%; width: 26vw; transform: translateY(-78%); }
+    /* no celular os títulos ficam um embaixo do outro: abre espaço para a gota no meio */
+    .nl4-hero__dsgn { padding-bottom: calc(17vw + 14px); }
+    .nl4-hero__faixa > .nl4-col { padding-top: calc(17vw + 14px); }
+    .nl4-hero__gota { left: 50%; width: 34vw; transform: translate(-50%, -50%); }
 }
 
 /* =========================================================
@@ -549,25 +559,31 @@
 /* acende: foto no tom, nome na cor oposta */
 .nl4-card:hover,
 .nl4-card:focus-visible,
-.nl4-card.is-lit {
+.nl4-card.is-lit,
+.nl4-card.is-open {
     background: rgba(255, 255, 255, 0.04);
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
 .nl4-card:hover .nl4-card__foto img,
 .nl4-card:focus-visible .nl4-card__foto img,
-.nl4-card.is-lit .nl4-card__foto img { opacity: 1; filter: grayscale(1) contrast(1.08) brightness(0.95); }
+.nl4-card.is-lit .nl4-card__foto img,
+.nl4-card.is-open .nl4-card__foto img { opacity: 1; filter: grayscale(1) contrast(1.08) brightness(0.95); }
 .nl4-card:hover .nl4-card__foto::after,
 .nl4-card:focus-visible .nl4-card__foto::after,
-.nl4-card.is-lit .nl4-card__foto::after { opacity: 0.92; }
+.nl4-card.is-lit .nl4-card__foto::after,
+.nl4-card.is-open .nl4-card__foto::after { opacity: 0.92; }
 .nl4-card:hover .nl4-card__tit b,
 .nl4-card:focus-visible .nl4-card__tit b,
 .nl4-card.is-lit .nl4-card__tit b,
+.nl4-card.is-open .nl4-card__tit b,
 .nl4-card:hover .nl4-card__num,
 .nl4-card:focus-visible .nl4-card__num,
-.nl4-card.is-lit .nl4-card__num { color: var(--tom-nome); }
+.nl4-card.is-lit .nl4-card__num,
+.nl4-card.is-open .nl4-card__num { color: var(--tom-nome); }
 .nl4-card:hover .nl4-card__ver,
 .nl4-card:focus-visible .nl4-card__ver,
-.nl4-card.is-lit .nl4-card__ver { opacity: 1; transform: none; }
+.nl4-card.is-lit .nl4-card__ver,
+.nl4-card.is-open .nl4-card__ver { opacity: 1; transform: none; }
 .nl4-card:focus-visible { outline: 2px solid var(--tom-nome); outline-offset: 2px; }
 .nl4-card--sem-foto { cursor: default; }
 
@@ -736,13 +752,12 @@
     color: #FFFFFF;
 }
 .nl4-cta__gota {
-    position: absolute;
-    right: clamp(-40px, -2vw, -16px);
-    top: clamp(-60px, -4vw, -30px);
-    width: clamp(78px, 7.4vw, 132px);
+    /* 30/12: maior e centralizada entre o título e a cápsula */
+    width: clamp(112px, 9.4vw, 176px);
+    margin: 0 auto clamp(32px, 3vw, 52px);
 }
 .nl4-cta__tit {
-    margin: 0 0 clamp(36px, 3.6vw, 58px);
+    margin: 0 0 clamp(32px, 3vw, 52px);
     font-family: var(--font-condensed);
     font-weight: 600;
     font-size: clamp(2.3rem, 4.4vw, 5.2rem);
@@ -882,6 +897,7 @@
 .diferenciais-section,
 .concept-blocks,
 .hl > .cat-drawer,
+.nl4-hl > .cat-drawer,
 .process-section,
 .dark-band .process-section {
     position: relative;
@@ -1385,4 +1401,23 @@
     .hd5-abre__tit { font-size: 16vw; white-space: nowrap; }
     .hd5-hunters { grid-template-columns: 1fr; }
     .hd5-hunters li { min-height: 0; }
+}
+
+/* =========================================================
+   WORK PROFILE · categorias (30/12/2026)
+   As faixas usam o mesmo bloco fino dos projetos da home (.nl4-card).
+   O clique abre a gaveta com os projetos logo abaixo da faixa.
+   ========================================================= */
+.destaques--categorias { padding-inline: 0; background: var(--nl4-preto); }
+.destaques--categorias .nl4-col .destaques__head { padding: 0 3.4cqw clamp(36px, 3.4vw, 64px); }
+.destaques--categorias .nl4-col .destaques__head > * { padding-left: 0; margin-left: 0; }
+.nl4-card[data-cat] .nl4-card__ver { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.75), 0 0 2px rgba(0, 0, 0, 0.5); }
+.nl4-card[data-cat] .nl4-card__ver i { transition: transform 420ms ease; }
+.nl4-card[data-cat].is-open .nl4-card__ver i { transform: rotate(90deg); }
+.nl4-hl > .cat-drawer { padding: clamp(28px, 3cqw, 56px) 3.4cqw clamp(40px, 4cqw, 76px); }
+@media (max-width: 768px) {
+    .destaques--categorias .nl4-col .destaques__head { padding-inline: 5cqw; }
+    .destaques--categorias .destaques__head .t-frame { max-width: calc(100% - 18px); }
+    .nl4-hl > .cat-drawer { padding: 24px 5cqw 36px; }
+    .nl4-hl > .cat-drawer .cat-drawer__grid { margin-inline: -5cqw; padding-inline: 5cqw; scroll-padding-inline: 5cqw; }
 }
