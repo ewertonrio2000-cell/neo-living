@@ -1404,20 +1404,102 @@
 }
 
 /* =========================================================
-   WORK PROFILE · categorias (30/12/2026)
-   As faixas usam o mesmo bloco fino dos projetos da home (.nl4-card).
-   O clique abre a gaveta com os projetos logo abaixo da faixa.
+   WORK PROFILE e INCORPORAÇÕES · faixas (30/12/2026)
+   Mesmo bloco fino dos projetos da home (.nl4-card). No Work Profile o
+   clique abre a gaveta com os projetos logo abaixo da faixa.
    ========================================================= */
-.destaques--categorias { padding-inline: 0; background: var(--nl4-preto); }
-.destaques--categorias .nl4-col .destaques__head { padding: 0 3.4cqw clamp(36px, 3.4vw, 64px); }
-.destaques--categorias .nl4-col .destaques__head > * { padding-left: 0; margin-left: 0; }
-.nl4-card[data-cat] .nl4-card__ver { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.75), 0 0 2px rgba(0, 0, 0, 0.5); }
+.destaques--faixas { padding-inline: 0; background: var(--nl4-preto); }
+.destaques--faixas .nl4-col .destaques__head { padding: 0 3.4cqw clamp(36px, 3.4vw, 64px); }
+.destaques--faixas .nl4-col .destaques__head > * { margin-left: 0; }
+.destaques--faixas .nl4-card__ver { text-shadow: 0 1px 10px rgba(0, 0, 0, 0.75), 0 0 2px rgba(0, 0, 0, 0.5); }
 .nl4-card[data-cat] .nl4-card__ver i { transition: transform 420ms ease; }
 .nl4-card[data-cat].is-open .nl4-card__ver i { transform: rotate(90deg); }
 .nl4-hl > .cat-drawer { padding: clamp(28px, 3cqw, 56px) 3.4cqw clamp(40px, 4cqw, 76px); }
 @media (max-width: 768px) {
-    .destaques--categorias .nl4-col .destaques__head { padding-inline: 5cqw; }
-    .destaques--categorias .destaques__head .t-frame { max-width: calc(100% - 18px); }
+    .destaques--faixas .nl4-col .destaques__head { padding-inline: 5cqw; }
+    .destaques--faixas .destaques__head .t-frame { max-width: calc(100% - 18px); line-height: 1.1; }
     .nl4-hl > .cat-drawer { padding: 24px 5cqw 36px; }
     .nl4-hl > .cat-drawer .cat-drawer__grid { margin-inline: -5cqw; padding-inline: 5cqw; scroll-padding-inline: 5cqw; }
+}
+
+/* o degradê do título é recortado na caixa: esta folga devolve o til do Õ */
+.destaques--faixas .t-frame.t-secao { padding-top: 0.24em; margin-top: -0.24em; }
+
+/* ---------- Acesso Rahra: cápsula de fio dourado, à direita do título ---------- */
+.destaques__head--acesso {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px 40px;
+}
+.nl4-acesso {
+    --ouro: linear-gradient(100deg, #B8924E 0%, #E6CB8E 38%, #F6E7BF 52%, #DDBD7A 68%, #B08A47 100%);
+    position: relative;
+    isolation: isolate;
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(18px, 1.6vw, 28px);
+    margin-bottom: clamp(14px, 1.3vw, 24px);
+    padding: clamp(17px, 1.2vw, 22px) clamp(28px, 2.2vw, 42px);
+    border-radius: 999px;
+    background: rgba(10, 10, 10, 0.72);
+    font-family: var(--font-body);
+    font-size: clamp(0.8125rem, 0.92vw, 1.0625rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #E6CB8E;
+    transition: background-color 500ms ease, box-shadow 500ms ease;
+}
+.nl4-acesso::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: var(--ouro);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    pointer-events: none;
+}
+.nl4-acesso span {
+    background: var(--ouro);
+    -webkit-background-clip: text;
+            background-clip: text;
+    color: transparent;
+}
+.nl4-acesso b { font-weight: 600; }
+.nl4-acesso i {
+    position: relative;
+    width: 30px;
+    height: 1px;
+    background: #DDBD7A;
+    transition: width 500ms ease;
+}
+.nl4-acesso i::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-top: 1px solid #DDBD7A;
+    border-right: 1px solid #DDBD7A;
+    transform: translateY(-50%) rotate(45deg);
+}
+.nl4-acesso:hover,
+.nl4-acesso:focus-visible {
+    background: rgba(40, 32, 18, 0.82);
+    box-shadow: 0 10px 40px rgba(214, 178, 106, 0.18);
+}
+.nl4-acesso:hover i { width: 44px; }
+.nl4-acesso:focus-visible { outline: 2px solid #E6CB8E; outline-offset: 4px; }
+@media (max-width: 1100px) {
+    .destaques__head--acesso { flex-direction: column; align-items: flex-start; }
+    .nl4-acesso { margin-bottom: 0; }
 }
